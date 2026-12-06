@@ -1,0 +1,104 @@
+{
+ "partition": {
+  "rows_total": 8966,
+  "definition": "never-seen powder (no fitted BA row) AND |vel err|<=60 AND pressure-clean (no q_pres)"
+ },
+ "engine_vs_lookup_same_rows": {
+  "n_rows_identical": 4656,
+  "lookup": {
+   "n": 4656,
+   "mae": 6.293,
+   "median": 0.0,
+   "w10": 83.0
+  },
+  "engine": {
+   "n": 4656,
+   "mae": 11.663,
+   "median": -9.59,
+   "w10": 45.1
+  },
+  "delta_mae_pp": 5.37,
+  "delta_median_pp": -9.59,
+  "delta_w10_pp": -38.0
+ },
+ "engine_full_partition": {
+  "n": 8966,
+  "mae": 11.736,
+  "median": -9.64,
+  "w10": 45.1
+ },
+ "per_stratum": {
+  "hodgdon": {
+   "n": 875,
+   "lookup": {
+    "n": 875,
+    "mae": 10.141,
+    "median": -0.14,
+    "w10": 71.9
+   },
+   "engine": {
+    "n": 875,
+    "mae": 10.505,
+    "median": -9.35,
+    "w10": 49.8
+   }
+  },
+  "western": {
+   "n": 2524,
+   "lookup": {
+    "n": 2524,
+    "mae": 5.071,
+    "median": 0.0,
+    "w10": 86.2
+   },
+   "engine": {
+    "n": 2524,
+    "mae": 13.431,
+    "median": -10.66,
+    "w10": 36.6
+   }
+  },
+  "winacc": {
+   "n": 1257,
+   "lookup": {
+    "n": 1257,
+    "mae": 6.07,
+    "median": 0.0,
+    "w10": 84.5
+   },
+   "engine": {
+    "n": 1257,
+    "mae": 8.921,
+    "median": -7.62,
+    "w10": 58.8
+   }
+  }
+ },
+ "group_structure": {
+  "n_groups": 2882,
+  "groups_ge3": 1098,
+  "n_charges_hist": {
+   "1": 521,
+   "2": 1263,
+   "3": 268,
+   "4": 442,
+   "5": 62,
+   "6": 134
+  }
+ },
+ "variant_unrestricted_groups": {
+  "n": 4656,
+  "lookup": {
+   "n": 4656,
+   "mae": 6.357,
+   "median": 0.0,
+   "w10": 83.1
+  },
+  "engine": {
+   "n": 4656,
+   "mae": 11.663,
+   "median": -9.59,
+   "w10": 45.1
+  }
+ }
+}

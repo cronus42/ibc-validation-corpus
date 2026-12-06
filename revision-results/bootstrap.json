@@ -1,0 +1,243 @@
+{
+ "combined_clustered_by_powder": {
+  "point": [
+   7.551,
+   -3.21,
+   73.37
+  ],
+  "ci95": [
+   6.426,
+   -4.7,
+   65.788
+  ],
+  "ci95_hi": [
+   8.725,
+   -2.03,
+   80.471
+  ],
+  "n_clusters": 65,
+  "stat_names": [
+   "MAE_pct",
+   "median_pct",
+   "within10_pct"
+  ],
+  "n_rows": 30327,
+  "mean_cluster_size": 466.6
+ },
+ "combined_clustered_by_powder_x_cartridge": {
+  "point": [
+   7.551,
+   -3.21,
+   73.37
+  ],
+  "ci95": [
+   7.234,
+   -3.57,
+   71.364
+  ],
+  "ci95_hi": [
+   7.87,
+   -2.84,
+   75.328
+  ],
+  "n_clusters": 2176,
+  "stat_names": [
+   "MAE_pct",
+   "median_pct",
+   "within10_pct"
+  ],
+  "n_rows": 30327,
+  "mean_cluster_size": 13.9
+ },
+ "diff_fitted_minus_never_seen_powder": {
+  "point": [
+   -6.289,
+   7.92,
+   41.297
+  ],
+  "ci95_lo": [
+   -6.965,
+   6.81,
+   37.015
+  ],
+  "ci95_hi": [
+   -5.601,
+   9.0,
+   45.485
+  ],
+  "stat_names": [
+   "dMAE_pct",
+   "dmedian_pct",
+   "dwithin10_pp"
+  ],
+  "n_a": 21110,
+  "n_b": 9217,
+  "clusters_a": 1622,
+  "clusters_b": 554
+ },
+ "diff_hodgdon_minus_western": {
+  "point": [
+   -4.616,
+   3.23,
+   26.855
+  ],
+  "ci95_lo": [
+   -5.346,
+   2.31,
+   22.656
+  ],
+  "ci95_hi": [
+   -3.909,
+   4.31,
+   31.077
+  ],
+  "stat_names": [
+   "dMAE_pct",
+   "dmedian_pct",
+   "dwithin10_pp"
+  ],
+  "n_a": 16415,
+  "n_b": 9887,
+  "clusters_a": 1277,
+  "clusters_b": 722
+ },
+ "diff_winacc_minus_western": {
+  "point": [
+   -2.427,
+   -0.01,
+   11.657
+  ],
+  "ci95_lo": [
+   -3.413,
+   -1.4,
+   5.348
+  ],
+  "ci95_hi": [
+   -1.452,
+   1.62,
+   17.855
+  ],
+  "stat_names": [
+   "dMAE_pct",
+   "dmedian_pct",
+   "dwithin10_pp"
+  ],
+  "n_a": 4025,
+  "n_b": 9887,
+  "clusters_a": 299,
+  "clusters_b": 722
+ },
+ "diff_hodgdon_minus_winacc": {
+  "point": [
+   -2.189,
+   3.24,
+   15.198
+  ],
+  "ci95_lo": [
+   -2.997,
+   1.98,
+   9.969
+  ],
+  "ci95_hi": [
+   -1.412,
+   4.35,
+   20.642
+  ],
+  "stat_names": [
+   "dMAE_pct",
+   "dmedian_pct",
+   "dwithin10_pp"
+  ],
+  "n_a": 16415,
+  "n_b": 4025,
+  "clusters_a": 1277,
+  "clusters_b": 299
+ },
+ "magpro_arm_diffs": {
+  "point": [
+   -2.33,
+   11.99,
+   14.32,
+   -0.625,
+   -8.857,
+   2.229
+  ],
+  "ci95_lo": [
+   -2.99,
+   10.995,
+   13.755,
+   -1.33,
+   -10.01,
+   0.0
+  ],
+  "ci95_hi": [
+   -1.67,
+   12.97,
+   15.01,
+   0.16,
+   -7.547,
+   5.128
+  ],
+  "stat_names": [
+   "dmed_donor_grid",
+   "dmed_donor_control",
+   "dmed_grid_control",
+   "dmae_donor_grid",
+   "dmae_donor_control",
+   "dw10_donor_grid"
+  ],
+  "n_rows": 314,
+  "n_cartridge_clusters": 17
+ },
+ "magpro_arm_stats": {
+  "control": {
+   "n": 314,
+   "n_keep": 314,
+   "med": -11.79,
+   "mae": 11.97,
+   "q": 0,
+   "w5": 3.2,
+   "w10": 28.7
+  },
+  "donor_magnum": {
+   "n": 314,
+   "n_keep": 314,
+   "med": 0.21,
+   "mae": 3.11,
+   "q": 0,
+   "w5": 82.5,
+   "w10": 98.4
+  },
+  "grid_160_776": {
+   "n": 314,
+   "n_keep": 314,
+   "med": 2.54,
+   "mae": 3.73,
+   "q": 0,
+   "w5": 71.7,
+   "w10": 96.2
+  }
+ },
+ "magpro_control_is_donor_exact": 0,
+ "magpro_n_holdout": 314,
+ "ess": {
+  "powder": {
+   "clusters": 65,
+   "mean_cluster_size": 466.6,
+   "ess_note": "cluster bootstrap; effective independent units = number of clusters",
+   "ess_lower_bound": 65
+  },
+  "powder_x_cartridge": {
+   "clusters": 2176,
+   "mean_cluster_size": 13.9,
+   "ess_note": "cluster bootstrap; effective independent units = number of clusters",
+   "ess_lower_bound": 2176
+  },
+  "magpro_cartridge": {
+   "clusters": 17,
+   "mean_cluster_size": 18.5,
+   "ess_note": "cluster bootstrap; effective independent units = number of clusters",
+   "ess_lower_bound": 17
+  }
+ }
+}

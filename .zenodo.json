@@ -1,0 +1,26 @@
+{
+ "title": "Published-Data Validation Corpus for the Interior Ballistics Calculator (IBC)",
+ "description": "Artifact accompanying 'Published-Data Validation of a Consumer Interior-Ballistics Engine' (reloadingcalc.com/paper.pdf). 30,348-row master table of published loads transcribed from print editions with per-row engine simulation outputs, signed error percentages, quarantine flags, and preregistered analysis outputs. Published load data remains the property of the respective publishers and is reproduced for scientific verification under citation; engine simulation outputs are original work.",
+ "creators": [
+  {
+   "name": "reloadingcalc.com",
+   "affiliation": "Withywindle Farms"
+  }
+ ],
+ "license": "CC-BY-4.0",
+ "upload_type": "dataset",
+ "access_right": "open",
+ "related_identifiers": [
+  {
+   "identifier": "https://reloadingcalc.com/paper.pdf",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  }
+ ],
+ "keywords": [
+  "interior ballistics",
+  "reloading",
+  "validation corpus",
+  "handloading"
+ ]
+}

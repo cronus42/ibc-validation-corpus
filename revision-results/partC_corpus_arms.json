@@ -1,0 +1,186 @@
+{
+ "served_instr": {
+  "graded": {
+   "n": 30323,
+   "mae": 7.787,
+   "median": -2.66,
+   "w10": 72.5,
+   "mean": -2.22
+  },
+  "per_stratum": {
+   "hodgdon": {
+    "n": 16415,
+    "mae": 5.755,
+    "median": -2.09,
+    "w10": 84.1,
+    "mean": -2.3
+   },
+   "western": {
+    "n": 9883,
+    "mae": 11.096,
+    "median": -2.89,
+    "w10": 54.7,
+    "mean": -0.66
+   },
+   "winacc": {
+    "n": 4025,
+    "mae": 7.945,
+    "median": -5.33,
+    "w10": 68.9,
+    "mean": -5.74
+   }
+  }
+ },
+ "saint": {
+  "graded": {
+   "n": 13171,
+   "mae": 49.116,
+   "median": -51.6,
+   "w10": 0.6,
+   "mean": -49.12
+  },
+  "per_stratum": {
+   "hodgdon": {
+    "n": 6703,
+    "mae": 51.121,
+    "median": -54.13,
+    "w10": 1.0,
+    "mean": -51.12
+   },
+   "western": {
+    "n": 5739,
+    "mae": 46.818,
+    "median": -47.53,
+    "w10": 0.1,
+    "mean": -46.82
+   },
+   "winacc": {
+    "n": 729,
+    "mae": 48.772,
+    "median": -48.03,
+    "w10": 0.0,
+    "mean": -48.77
+   }
+  },
+  "same_rows_vs_served": {
+   "n": 13165,
+   "arm": {
+    "n": 13165,
+    "mae": 49.118,
+    "median": -51.61,
+    "w10": 0.6,
+    "mean": -49.12
+   },
+   "served": {
+    "n": 13165,
+    "mae": 7.767,
+    "median": -3.26,
+    "w10": 72.6,
+    "mean": -2.02
+   },
+   "dMAE_pp": 41.351,
+   "dmedian_pp": -48.34,
+   "dw10_pp": -72.0,
+   "per_stratum": {
+    "hodgdon": {
+     "arm": {
+      "n": 6702,
+      "mae": 51.123,
+      "median": -54.13,
+      "w10": 1.0,
+      "mean": -51.12
+     },
+     "served": {
+      "n": 6702,
+      "mae": 4.921,
+      "median": -2.53,
+      "w10": 92.1,
+      "mean": -1.86
+     }
+    },
+    "western": {
+     "arm": {
+      "n": 5734,
+      "mae": 46.819,
+      "median": -47.54,
+      "w10": 0.1,
+      "mean": -46.82
+     },
+     "served": {
+      "n": 5734,
+      "mae": 10.808,
+      "median": -3.76,
+      "w10": 53.2,
+      "mean": -1.28
+     }
+    },
+    "winacc": {
+     "arm": {
+      "n": 729,
+      "mae": 48.772,
+      "median": -48.03,
+      "w10": 0.0,
+      "mean": -48.77
+     },
+     "served": {
+      "n": 729,
+      "mae": 10.019,
+      "median": -10.55,
+      "w10": 45.4,
+      "mean": -9.38
+     }
+    }
+   }
+  }
+ },
+ "_instr": {
+  "total": {
+   "n_runs": 30348,
+   "dense": 0,
+   "floor": 0,
+   "cap5000": 0,
+   "phiclamp": 0,
+   "ffglobal": 0,
+   "trunc": 1642,
+   "stall": 2,
+   "noburn": 30348,
+   "z_exit_below_1": 19390,
+   "incomplete_burn_z_exit_lt_0995": 13980,
+   "note_noburn": "noburn=1 on every run is a trace-allocation artifact: burnout_time_ms derives from result->burn_fraction_data, which is NULL in batch CLI runs (no trace buffers), so the field is always NaN. The honest incomplete-burn measure is z_exit < 0.995 at muzzle exit (counted here).",
+   "z_exit_summary": {
+    "n": 28706,
+    "min": 0.5427,
+    "median": 0.9958
+   }
+  },
+  "by_lane": {
+   "hodgdon": {
+    "n_runs": 16418,
+    "dense": 0,
+    "floor": 0,
+    "cap5000": 0,
+    "trunc": 0,
+    "stall": 0,
+    "incomplete_burn_z_exit_lt_0995": 6549
+   },
+   "winacc": {
+    "n_runs": 4032,
+    "dense": 0,
+    "floor": 0,
+    "cap5000": 0,
+    "trunc": 2,
+    "stall": 2,
+    "incomplete_burn_z_exit_lt_0995": 2100
+   },
+   "western": {
+    "n_runs": 9898,
+    "dense": 0,
+    "floor": 0,
+    "cap5000": 0,
+    "trunc": 1640,
+    "stall": 0,
+    "incomplete_burn_z_exit_lt_0995": 5331
+   }
+  }
+ }
+}

@@ -1,0 +1,3340 @@
+{
+ "dataset": "printed-manual loads",
+ "engine_version": "v1.1.14",
+ "engine_sha": "da7ac091effacaadd31144bb1537206f3936bbd9",
+ "generated_unix": 1794837518,
+ "corpus": {
+  "rows_collected": 10883,
+  "rows_resolved": 9898,
+  "rows_excluded": 985,
+  "charge_weight": {
+   "as_printed": 8735,
+   "recovered": 775,
+   "assumed": 388
+  },
+  "description": "Load rows exactly as printed in published reloading manuals (charge, barrel, bullet, printed velocity and pressure), simulated by the deployed engine. Where a printed row omitted the charge weight, it was recovered from cartridge and bullet class data where possible; rows whose propellant could not be positively identified are excluded; pressure rows printed in inconsistent units were converted."
+ },
+ "claims": {
+  "velocity": "Manual-corpus velocity: typical error ~15% with a known ~11% low bias against manual data - usable for comparison, not for charge work-up.",
+  "pressure": "Pressure for manual-corpus loads is indicative only - printed values are read roughly a third low on median, and book-era crusher/transducer spread is wider than any simulator should claim to absorb. For load development, use chronograph-verified data."
+ },
+ "summary_basis": "All summary statistics and worst-row tails are computed on the trustworthy subset only: corpus-suspect rows (listed under 'quarantine') are excluded from every published figure, and so are no-exit (truncated) runs - loads whose simulated projectile never exits the barrel inside the 5 ms window, disclosed under 'no_exit'.",
+ "summary": {
+  "velocity": {
+   "n": 9796,
+   "median": -5.27,
+   "mean": -4.32,
+   "mae": 10.27,
+   "sd": 12.7,
+   "w5": 32.2,
+   "w10": 57.7,
+   "lo": -51.98,
+   "hi": 56.55
+  },
+  "pressure_cup": {
+   "n": 1679,
+   "median": -16.0,
+   "mean": -15.21,
+   "mae": 23.46,
+   "sd": 23.89,
+   "w5": 14.4,
+   "w10": 26.4,
+   "lo": -59.8,
+   "hi": 59.92
+  },
+  "pressure_psi": {
+   "n": 3615,
+   "median": -22.48,
+   "mean": -20.99,
+   "mae": 24.32,
+   "sd": 19.18,
+   "w5": 12.5,
+   "w10": 21.3,
+   "lo": -59.85,
+   "hi": 57.68
+  }
+ },
+ "tails": {
+  "velocity": [
+   {
+    "cartridge": ".45 Colt",
+    "powder": "5744",
+    "charge_gr": 16.2,
+    "err": 56.5
+   },
+   {
+    "cartridge": ".450 Marlin",
+    "powder": "4064",
+    "charge_gr": 80.0,
+    "err": 56.3
+   },
+   {
+    "cartridge": ".38-40 Win.",
+    "powder": "2015",
+    "charge_gr": 22.5,
+    "err": 55.8
+   },
+   {
+    "cartridge": ".32-20 Win.",
+    "powder": "2015",
+    "charge_gr": 13.3,
+    "err": 55.7
+   },
+   {
+    "cartridge": ".44-40 Win.",
+    "powder": "No 2",
+    "charge_gr": 6.7,
+    "err": 55.2
+   }
+  ],
+  "pressure_cup": [
+   {
+    "cartridge": ".303 British",
+    "powder": "4064",
+    "charge_gr": 50.0,
+    "err": 59.9
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 18.7,
+    "err": -59.8
+   },
+   {
+    "cartridge": "7-30 Waters",
+    "powder": "4064",
+    "charge_gr": 38.0,
+    "err": 59.8
+   },
+   {
+    "cartridge": ".38 S&W",
+    "powder": "No 2",
+    "charge_gr": 2.8,
+    "err": 59.6
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 9",
+    "charge_gr": 13.1,
+    "err": -59.5
+   }
+  ],
+  "pressure_psi": [
+   {
+    "cartridge": "9 mm Luger",
+    "powder": "No 7",
+    "charge_gr": 6.5,
+    "err": -59.9
+   },
+   {
+    "cartridge": ".450 Bushmaster",
+    "powder": "No 9",
+    "charge_gr": 24.9,
+    "err": -59.8
+   },
+   {
+    "cartridge": ".454 Casull",
+    "powder": "True Blue",
+    "charge_gr": 16.0,
+    "err": -59.3
+   },
+   {
+    "cartridge": ".454 Casull",
+    "powder": "True Blue",
+    "charge_gr": 20.5,
+    "err": -59.0
+   },
+   {
+    "cartridge": "9 mm Luger",
+    "powder": "No 7",
+    "charge_gr": 6.5,
+    "err": -58.8
+   }
+  ]
+ },
+ "quarantine": {
+  "threshold_pct": 60.0,
+  "note": "Load rows where |velocity error| or |pressure error| exceeds 60.0% are treated as corpus-suspect: the printed values are disclaimed by the source itself or fail basic physical checks. Suspect rows are excluded from the worst-row tails and from all summary statistics; they are listed here for provenance only, and no accuracy claim is made for them.",
+  "count": 83,
+  "rows": [
+   {
+    "cartridge": "9 mm Makarov",
+    "powder": "No 5",
+    "charge_gr": 5.6,
+    "err": 111.9,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".45-70 Govt.",
+    "powder": "3100",
+    "charge_gr": 56.0,
+    "err": 111.0,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".38-40 Win.",
+    "powder": "1680",
+    "charge_gr": 27.5,
+    "err": 108.9,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".45-70 Govt.",
+    "powder": "3100",
+    "charge_gr": 60.0,
+    "err": 106.3,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": "9 mm Makarov",
+    "powder": "No 5",
+    "charge_gr": 5.2,
+    "err": 100.5,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".45-70 Govt.",
+    "powder": "3100",
+    "charge_gr": 55.0,
+    "err": 96.7,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 S&W Spl.",
+    "powder": "5744",
+    "charge_gr": 11.9,
+    "err": 83.5,
+    "channel": "velocity",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".38-40 Win.",
+    "powder": "1680",
+    "charge_gr": 25.5,
+    "err": 82.2,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".45 Colt",
+    "powder": "5744",
+    "charge_gr": 20.0,
+    "err": 80.9,
+    "channel": "velocity",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 S&W Spl.",
+    "powder": "5744",
+    "charge_gr": 12.5,
+    "err": 80.3,
+    "channel": "velocity",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".45-70 Govt.",
+    "powder": "3100",
+    "charge_gr": 49.0,
+    "err": 79.0,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".30-30 Win.",
+    "powder": "4064",
+    "charge_gr": 40.0,
+    "err": 77.2,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".32-20 Win.",
+    "powder": "1680",
+    "charge_gr": 14.4,
+    "err": 76.2,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".45 Colt",
+    "powder": "No 5",
+    "charge_gr": 9.9,
+    "err": 73.9,
+    "channel": "velocity",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".38 S&W",
+    "powder": "No 5",
+    "charge_gr": 3.7,
+    "err": 73.0,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".454 Casull",
+    "powder": "No 7",
+    "charge_gr": 21.8,
+    "err": -71.1,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".38-40 Win.",
+    "powder": "1680",
+    "charge_gr": 23.5,
+    "err": 70.8,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 10.5,
+    "err": -70.3,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 10.0,
+    "err": -70.2,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 10.3,
+    "err": -69.6,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".41 Rem. Mag.",
+    "powder": "No 9",
+    "charge_gr": 13.5,
+    "err": -69.3,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 11.4,
+    "err": -68.9,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".45-70 Govt.",
+    "powder": "3100",
+    "charge_gr": 45.0,
+    "err": 68.6,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".45 Colt",
+    "powder": "5744",
+    "charge_gr": 16.0,
+    "err": 68.4,
+    "channel": "velocity",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 11.0,
+    "err": -68.3,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".41 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 11.2,
+    "err": -67.8,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 10.6,
+    "err": -67.7,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".300 WSM",
+    "powder": "5744",
+    "charge_gr": 27.5,
+    "err": -67.6,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".327 Fed. Mag.",
+    "powder": "No 7",
+    "charge_gr": 8.8,
+    "err": -67.5,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 12.2,
+    "err": -67.4,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 12.0,
+    "err": -67.1,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 9",
+    "charge_gr": 13.0,
+    "err": -67.1,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".45-70 Govt.",
+    "powder": "5744",
+    "charge_gr": 51.0,
+    "err": 66.4,
+    "channel": "velocity",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".327 Fed. Mag.",
+    "powder": "No 7",
+    "charge_gr": 10.0,
+    "err": -66.0,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".327 Fed. Mag.",
+    "powder": "No 7",
+    "charge_gr": 9.4,
+    "err": -65.8,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 9",
+    "charge_gr": 12.6,
+    "err": -65.7,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 13.2,
+    "err": -65.7,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 9",
+    "charge_gr": 16.0,
+    "err": -65.5,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".222 Rem.",
+    "powder": "4064",
+    "charge_gr": 24.0,
+    "err": -65.4,
+    "channel": "velocity",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".41 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 14.2,
+    "err": -65.4,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 9",
+    "charge_gr": 17.5,
+    "err": -65.4,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".327 Fed. Mag.",
+    "powder": "No 7",
+    "charge_gr": 10.4,
+    "err": -65.4,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".454 Casull",
+    "powder": "No 9",
+    "charge_gr": 24.8,
+    "err": -65.3,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".338 Lapua Mag.",
+    "powder": "5744",
+    "charge_gr": 9.3,
+    "err": -65.2,
+    "channel": "velocity",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".300 WSM",
+    "powder": "5744",
+    "charge_gr": 30.5,
+    "err": -64.6,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": "7.62 x 25 Tokarev",
+    "powder": "No 9",
+    "charge_gr": 8.5,
+    "err": -64.6,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 9",
+    "charge_gr": 18.5,
+    "err": -64.5,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 14.0,
+    "err": -64.4,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 9",
+    "charge_gr": 19.0,
+    "err": -64.4,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 9.8,
+    "err": -64.3,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 14.5,
+    "err": -63.9,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": "5.7 x 28",
+    "powder": "No 7",
+    "charge_gr": 6.8,
+    "err": -63.9,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 9",
+    "charge_gr": 11.9,
+    "err": -63.8,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": "5.7 x 28",
+    "powder": "No 7",
+    "charge_gr": 6.5,
+    "err": -63.8,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 15.0,
+    "err": -63.7,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".41 Rem. Mag.",
+    "powder": "No 9",
+    "charge_gr": 17.2,
+    "err": -63.6,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".41 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 14.3,
+    "err": -63.6,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 9",
+    "charge_gr": 11.6,
+    "err": -63.4,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".41 Rem. Mag.",
+    "powder": "No 9",
+    "charge_gr": 17.3,
+    "err": -63.1,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 10.1,
+    "err": -63.0,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".30 Carbine",
+    "powder": "No 9",
+    "charge_gr": 10.7,
+    "err": -63.0,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".41 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 14.0,
+    "err": -62.9,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 17.3,
+    "err": -62.7,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".41 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 15.5,
+    "err": -62.6,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".41 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 14.5,
+    "err": -62.4,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 16.2,
+    "err": -62.4,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".45 Auto",
+    "powder": "No 5",
+    "charge_gr": 10.8,
+    "err": 62.4,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 18.3,
+    "err": -62.2,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 17.5,
+    "err": -62.1,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".45 Colt",
+    "powder": "No 5",
+    "charge_gr": 11.0,
+    "err": 62.1,
+    "channel": "velocity",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 5",
+    "charge_gr": 7.6,
+    "err": 61.8,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 9",
+    "charge_gr": 13.5,
+    "err": -61.7,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 2",
+    "charge_gr": 5.4,
+    "err": -61.5,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 7",
+    "charge_gr": 11.2,
+    "err": -61.5,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".327 Fed. Mag.",
+    "powder": "No 7",
+    "charge_gr": 11.2,
+    "err": -61.5,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".454 Casull",
+    "powder": "True Blue",
+    "charge_gr": 18.5,
+    "err": -61.0,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 16.8,
+    "err": -60.9,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 20.5,
+    "err": -60.7,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".454 Casull",
+    "powder": "True Blue",
+    "charge_gr": 18.0,
+    "err": -60.7,
+    "channel": "pressure_psi",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".44 Rem. Mag.",
+    "powder": "No 7",
+    "charge_gr": 17.0,
+    "err": -60.5,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".32-20 Win.",
+    "powder": "2015",
+    "charge_gr": 14.3,
+    "err": 60.1,
+    "channel": "velocity",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".30-30 Win.",
+    "powder": "No 7",
+    "charge_gr": 7.4,
+    "err": -60.1,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   },
+   {
+    "cartridge": ".357 Mag.",
+    "powder": "No 2",
+    "charge_gr": 6.0,
+    "err": -60.1,
+    "channel": "pressure_cup",
+    "corpus_suspect": true
+   }
+  ]
+ },
+ "no_exit": {
+  "note": "No-exit predictions: runs the engine flagged as truncated (H4 contract). In these loads the projectile never exits the barrel inside the 5 ms integration window, so no muzzle velocity exists - the simulation's velocity figure is a mid-barrel value, which the engine's contract forbids treating as a muzzle velocity. Such runs are physically degenerate as graded predictions: they are excluded from every summary statistic, worst-row tail and per-powder row above, and are disclosed here rather than graded against printed velocities.",
+  "count": 3,
+  "by_block": {
+   "main": 1,
+   "winacc": 2
+  },
+  "rows": [
+   {
+    "block": "main",
+    "corpus_batch": "batch1",
+    "row_idx": 2408,
+    "cartridge": ".338 Lapua Mag.",
+    "powder": "5744",
+    "charge_gr": 9.3
+   },
+   {
+    "block": "winacc",
+    "corpus_batch": "AM-HODGDON",
+    "row_idx": 2463,
+    "cartridge": ".50 Browning",
+    "powder": "True Blue",
+    "charge_gr": 5.0
+   },
+   {
+    "block": "winacc",
+    "corpus_batch": "AM-HODGDON",
+    "row_idx": 2475,
+    "cartridge": ".50 Browning",
+    "powder": "True Blue",
+    "charge_gr": 4.8
+   }
+  ]
+ },
+ "powders": {
+  "basis": "One row per propellant in the graded corpus, computed from the same trustworthy subset as every figure above (suspect rows excluded). 'Calibrated' = the propellant has a burn-rate calibration entry in the engine's serving calibration table; uncalibrated propellants run the engine's legacy path. Medians and mean absolute errors use the same signed convention as the top-level figures (negative = model low). Pressure figures pool crusher (CUP) and transducer (PSI) printings, each compared as printed - a comparison against printings, not an accuracy claim. Sorted worst first by the largest absolute channel median.",
+  "sorted_by": "largest absolute channel median, worst first",
+  "anchored_meaning": "burn-rate calibration table entry (manufacturer + name)",
+  "count": 23,
+  "rows": [
+   {
+    "powder": "Accurate No 7",
+    "manufacturer": "Accurate",
+    "name": "No 7",
+    "anchored": false,
+    "rows": 343,
+    "velocity": {
+     "n": 343,
+     "median": -6.3,
+     "mae": 14.8
+    },
+    "pressure": {
+     "n": 173,
+     "median": -46.3,
+     "mae": 44.0
+    },
+    "worst_row": {
+     "err": -59.9,
+     "channel": "pressure_psi",
+     "cartridge": "9 mm Luger",
+     "charge_gr": 6.5
+    }
+   },
+   {
+    "powder": "Ramshot True Blue",
+    "manufacturer": "Ramshot",
+    "name": "True Blue",
+    "anchored": false,
+    "rows": 52,
+    "velocity": {
+     "n": 52,
+     "median": -10.8,
+     "mae": 12.3
+    },
+    "pressure": {
+     "n": 52,
+     "median": -43.1,
+     "mae": 40.0
+    },
+    "worst_row": {
+     "err": -59.3,
+     "channel": "pressure_psi",
+     "cartridge": ".454 Casull",
+     "charge_gr": 16.0
+    }
+   },
+   {
+    "powder": "Accurate 2015",
+    "manufacturer": "Accurate",
+    "name": "2015",
+    "anchored": false,
+    "rows": 871,
+    "velocity": {
+     "n": 871,
+     "median": -15.0,
+     "mae": 16.2
+    },
+    "pressure": {
+     "n": 455,
+     "median": -40.2,
+     "mae": 38.0
+    },
+    "worst_row": {
+     "err": 55.8,
+     "channel": "velocity",
+     "cartridge": ".38-40 Win.",
+     "charge_gr": 22.5
+    }
+   },
+   {
+    "powder": "Accurate 5744",
+    "manufacturer": "Accurate",
+    "name": "5744",
+    "anchored": false,
+    "rows": 973,
+    "velocity": {
+     "n": 973,
+     "median": -6.1,
+     "mae": 10.4
+    },
+    "pressure": {
+     "n": 393,
+     "median": -40.1,
+     "mae": 34.8
+    },
+    "worst_row": {
+     "err": -57.7,
+     "channel": "pressure_cup",
+     "cartridge": ".454 Casull",
+     "charge_gr": 32.0
+    }
+   },
+   {
+    "powder": "Ramshot X-Terminator",
+    "manufacturer": "Ramshot",
+    "name": "X-Terminator",
+    "anchored": false,
+    "rows": 210,
+    "velocity": {
+     "n": 210,
+     "median": -10.7,
+     "mae": 9.5
+    },
+    "pressure": {
+     "n": 210,
+     "median": -35.2,
+     "mae": 31.4
+    },
+    "worst_row": {
+     "err": -41.7,
+     "channel": "pressure_psi",
+     "cartridge": "30 Rem AR",
+     "charge_gr": 38.5
+    }
+   },
+   {
+    "powder": "Ramshot Silhouette",
+    "manufacturer": "Ramshot",
+    "name": "Silhouette",
+    "anchored": false,
+    "rows": 38,
+    "velocity": {
+     "n": 38,
+     "median": -2.8,
+     "mae": 5.8
+    },
+    "pressure": {
+     "n": 38,
+     "median": -31.7,
+     "mae": 29.3
+    },
+    "worst_row": {
+     "err": 45.6,
+     "channel": "pressure_psi",
+     "cartridge": ".45 Colt",
+     "charge_gr": 13.6
+    }
+   },
+   {
+    "powder": "Accurate Solo 1000 (approx.)",
+    "manufacturer": "Accurate",
+    "name": "Solo 1000 (approx.)",
+    "anchored": false,
+    "rows": 44,
+    "velocity": {
+     "n": 44,
+     "median": -30.3,
+     "mae": 28.8
+    },
+    "pressure": {
+     "n": 38,
+     "median": -29.1,
+     "mae": 27.5
+    },
+    "worst_row": {
+     "err": -44.0,
+     "channel": "pressure_cup",
+     "cartridge": ".38 Special",
+     "charge_gr": 3.4
+    }
+   },
+   {
+    "powder": "Ramshot Big Game",
+    "manufacturer": "Ramshot",
+    "name": "Big Game",
+    "anchored": true,
+    "rows": 210,
+    "velocity": {
+     "n": 210,
+     "median": -8.5,
+     "mae": 8.4
+    },
+    "pressure": {
+     "n": 210,
+     "median": -29.7,
+     "mae": 32.1
+    },
+    "worst_row": {
+     "err": -52.8,
+     "channel": "pressure_psi",
+     "cartridge": ".270 Win.",
+     "charge_gr": 51.1
+    }
+   },
+   {
+    "powder": "Accurate 4350",
+    "manufacturer": "Accurate",
+    "name": "4350",
+    "anchored": false,
+    "rows": 1188,
+    "velocity": {
+     "n": 1188,
+     "median": -12.7,
+     "mae": 13.7
+    },
+    "pressure": {
+     "n": 605,
+     "median": -29.1,
+     "mae": 27.6
+    },
+    "worst_row": {
+     "err": 55.3,
+     "channel": "pressure_psi",
+     "cartridge": ".45-70 Govt.",
+     "charge_gr": 56.0
+    }
+   },
+   {
+    "powder": "Ramshot TAC",
+    "manufacturer": "Ramshot",
+    "name": "TAC",
+    "anchored": true,
+    "rows": 195,
+    "velocity": {
+     "n": 195,
+     "median": -5.5,
+     "mae": 5.8
+    },
+    "pressure": {
+     "n": 195,
+     "median": -26.2,
+     "mae": 25.0
+    },
+    "worst_row": {
+     "err": -36.6,
+     "channel": "pressure_psi",
+     "cartridge": ".17 Rem.",
+     "charge_gr": 23.0
+    }
+   },
+   {
+    "powder": "Accurate No 2",
+    "manufacturer": "Accurate",
+    "name": "No 2",
+    "anchored": false,
+    "rows": 456,
+    "velocity": {
+     "n": 456,
+     "median": -1.3,
+     "mae": 12.4
+    },
+    "pressure": {
+     "n": 283,
+     "median": -24.6,
+     "mae": 25.1
+    },
+    "worst_row": {
+     "err": 59.6,
+     "channel": "pressure_cup",
+     "cartridge": ".38 S&W",
+     "charge_gr": 2.8
+    }
+   },
+   {
+    "powder": "Accurate No 9",
+    "manufacturer": "Accurate",
+    "name": "No 9",
+    "anchored": true,
+    "rows": 285,
+    "velocity": {
+     "n": 285,
+     "median": 1.5,
+     "mae": 13.1
+    },
+    "pressure": {
+     "n": 141,
+     "median": -24.1,
+     "mae": 28.7
+    },
+    "worst_row": {
+     "err": -59.8,
+     "channel": "pressure_psi",
+     "cartridge": ".450 Bushmaster",
+     "charge_gr": 24.9
+    }
+   },
+   {
+    "powder": "Accurate 1680",
+    "manufacturer": "Accurate",
+    "name": "1680",
+    "anchored": true,
+    "rows": 417,
+    "velocity": {
+     "n": 417,
+     "median": -4.3,
+     "mae": 9.3
+    },
+    "pressure": {
+     "n": 229,
+     "median": -22.7,
+     "mae": 23.9
+    },
+    "worst_row": {
+     "err": 53.0,
+     "channel": "velocity",
+     "cartridge": ".32-20 Win.",
+     "charge_gr": 12.2
+    }
+   },
+   {
+    "powder": "Ramshot Hunter",
+    "manufacturer": "Ramshot",
+    "name": "Hunter",
+    "anchored": true,
+    "rows": 273,
+    "velocity": {
+     "n": 273,
+     "median": -4.4,
+     "mae": 4.4
+    },
+    "pressure": {
+     "n": 273,
+     "median": -21.0,
+     "mae": 21.8
+    },
+    "worst_row": {
+     "err": -43.4,
+     "channel": "pressure_psi",
+     "cartridge": "6.5 x 55 SE",
+     "charge_gr": 40.5
+    }
+   },
+   {
+    "powder": "Accurate 2520",
+    "manufacturer": "Accurate",
+    "name": "2520",
+    "anchored": true,
+    "rows": 619,
+    "velocity": {
+     "n": 619,
+     "median": -2.9,
+     "mae": 6.5
+    },
+    "pressure": {
+     "n": 216,
+     "median": -15.1,
+     "mae": 21.3
+    },
+    "worst_row": {
+     "err": -44.1,
+     "channel": "pressure_cup",
+     "cartridge": ".30-06 Spring.",
+     "charge_gr": 47.5
+    }
+   },
+   {
+    "powder": "Accurate Nitro 100",
+    "manufacturer": "Accurate",
+    "name": "Nitro 100",
+    "anchored": false,
+    "rows": 58,
+    "velocity": {
+     "n": 58,
+     "median": -15.1,
+     "mae": 14.0
+    },
+    "pressure": {
+     "n": 49,
+     "median": 10.2,
+     "mae": 14.6
+    },
+    "worst_row": {
+     "err": 35.2,
+     "channel": "pressure_cup",
+     "cartridge": ".44 Rem. Mag.",
+     "charge_gr": 4.7
+    }
+   },
+   {
+    "powder": "Ramshot Enforcer",
+    "manufacturer": "Ramshot",
+    "name": "Enforcer",
+    "anchored": true,
+    "rows": 64,
+    "velocity": {
+     "n": 64,
+     "median": -3.6,
+     "mae": 4.2
+    },
+    "pressure": {
+     "n": 50,
+     "median": -14.6,
+     "mae": 16.2
+    },
+    "worst_row": {
+     "err": -41.0,
+     "channel": "pressure_psi",
+     "cartridge": ".454 Casull",
+     "charge_gr": 22.0
+    }
+   },
+   {
+    "powder": "Accurate No 5",
+    "manufacturer": "Accurate",
+    "name": "No 5",
+    "anchored": true,
+    "rows": 487,
+    "velocity": {
+     "n": 487,
+     "median": 10.5,
+     "mae": 16.2
+    },
+    "pressure": {
+     "n": 283,
+     "median": -0.8,
+     "mae": 23.2
+    },
+    "worst_row": {
+     "err": -59.2,
+     "channel": "pressure_cup",
+     "cartridge": ".44 S&W Spl.",
+     "charge_gr": 7.0
+    }
+   },
+   {
+    "powder": "Accurate 3100",
+    "manufacturer": "Accurate",
+    "name": "3100",
+    "anchored": true,
+    "rows": 835,
+    "velocity": {
+     "n": 835,
+     "median": -6.9,
+     "mae": 10.1
+    },
+    "pressure": {
+     "n": 285,
+     "median": -9.0,
+     "mae": 15.1
+    },
+    "worst_row": {
+     "err": 57.7,
+     "channel": "pressure_psi",
+     "cartridge": ".22-250 Rem.",
+     "charge_gr": 40.0
+    }
+   },
+   {
+    "powder": "Accurate 4064",
+    "manufacturer": "Accurate",
+    "name": "4064",
+    "anchored": true,
+    "rows": 524,
+    "velocity": {
+     "n": 524,
+     "median": -0.5,
+     "mae": 6.7
+    },
+    "pressure": {
+     "n": 184,
+     "median": -5.4,
+     "mae": 13.8
+    },
+    "worst_row": {
+     "err": 59.9,
+     "channel": "pressure_cup",
+     "cartridge": ".303 British",
+     "charge_gr": 50.0
+    }
+   },
+   {
+    "powder": "Ramshot Magnum",
+    "manufacturer": "Ramshot",
+    "name": "Magnum",
+    "anchored": true,
+    "rows": 247,
+    "velocity": {
+     "n": 247,
+     "median": 0.3,
+     "mae": 2.1
+    },
+    "pressure": {
+     "n": 247,
+     "median": -2.7,
+     "mae": 3.8
+    },
+    "worst_row": {
+     "err": -14.7,
+     "channel": "pressure_psi",
+     "cartridge": ".338 Lapua Mag.",
+     "charge_gr": 91.2
+    }
+   },
+   {
+    "powder": "Accurate 2460",
+    "manufacturer": "Accurate",
+    "name": "2460",
+    "anchored": true,
+    "rows": 557,
+    "velocity": {
+     "n": 557,
+     "median": -2.3,
+     "mae": 5.9
+    },
+    "pressure": {
+     "n": 202,
+     "median": -0.6,
+     "mae": 9.8
+    },
+    "worst_row": {
+     "err": -44.3,
+     "channel": "velocity",
+     "cartridge": ".223 Rem.",
+     "charge_gr": 27.0
+    }
+   },
+   {
+    "powder": "Accurate 2230",
+    "manufacturer": "Accurate",
+    "name": "2230",
+    "anchored": true,
+    "rows": 850,
+    "velocity": {
+     "n": 850,
+     "median": -1.5,
+     "mae": 5.6
+    },
+    "pressure": {
+     "n": 483,
+     "median": -2.1,
+     "mae": 9.4
+    },
+    "worst_row": {
+     "err": -44.3,
+     "channel": "velocity",
+     "cartridge": ".223 Rem.",
+     "charge_gr": 27.0
+    }
+   }
+  ],
+  "manual_corpus": {
+   "basis": "Per-powder disclosure for the Annual Manuals expansion corpus (Hodgdon/IMR load tables, nine editions AM17-AM25; loads graded only where verified identical in at least two editions, at each load's printed charge, bullet and barrel). Same trustworthy subset rule as every other published figure (suspect rows excluded). 'Calibrated' = burn-rate calibration entry in the engine's serving calibration table, same identity the calculator marks loads with. 'Editions' = number of manual editions the powder's graded loads were verified across. Medians and mean absolute errors use the same signed convention as the top-level figures (negative = model low); pressure figures pool crusher (CUP) and transducer (PSI) printings, each compared as printed - a comparison against printings, not an accuracy claim.",
+   "sorted_by": "largest absolute channel median, worst first",
+   "anchored_meaning": "burn-rate calibration table entry (manufacturer + name)",
+   "corpus": {
+    "name": "Hodgdon/IMR load tables, Annual Manuals AM17-AM25 (nine editions)",
+    "card": "t_78339e3f",
+    "editions": 8,
+    "rows_printed": 65378,
+    "rows_verified": 16445,
+    "rows_simulated": 16418,
+    "loads_distinct": 18945,
+    "verified_multi_edition": 16445,
+    "editions_extracted": 9,
+    "editions_note": "Nine editions extracted (AM17-AM25); AM25 contributes corroboration only and carries no graded rows, so 8 editions carry graded loads."
+   },
+   "engine_version": "v1.1.14",
+   "engine_sha": "41ff483b19877bb515fe3381d84a1c62277bc1ea3ce7115964aef961202f25ea",
+   "count": 37,
+   "rows": [
+    {
+     "powder": "Hodgdon Longshot",
+     "manufacturer": "Hodgdon",
+     "name": "Longshot",
+     "anchored": false,
+     "rows": 238,
+     "velocity": {
+      "n": 238,
+      "median": -14.9,
+      "mae": 15.1
+     },
+     "pressure": {
+      "n": 238,
+      "median": -41.8,
+      "mae": 40.4
+     },
+     "worst_row": {
+      "err": -60.0,
+      "channel": "pressure_psi",
+      "cartridge": ".327 Fed. Mag.",
+      "charge_gr": 7.2
+     },
+     "editions": 5
+    },
+    {
+     "powder": "Hodgdon CFE-Pistol",
+     "manufacturer": "Hodgdon",
+     "name": "CFE-Pistol",
+     "anchored": false,
+     "rows": 307,
+     "velocity": {
+      "n": 307,
+      "median": -15.0,
+      "mae": 14.9
+     },
+     "pressure": {
+      "n": 307,
+      "median": -40.5,
+      "mae": 37.6
+     },
+     "worst_row": {
+      "err": -59.7,
+      "channel": "pressure_psi",
+      "cartridge": ".357 Mag.",
+      "charge_gr": 6.9
+     },
+     "editions": 5
+    },
+    {
+     "powder": "Hodgdon HS-6",
+     "manufacturer": "Hodgdon",
+     "name": "HS-6",
+     "anchored": false,
+     "rows": 280,
+     "velocity": {
+      "n": 280,
+      "median": -9.5,
+      "mae": 10.3
+     },
+     "pressure": {
+      "n": 280,
+      "median": -39.0,
+      "mae": 36.9
+     },
+     "worst_row": {
+      "err": -59.9,
+      "channel": "pressure_psi",
+      "cartridge": ".357 Mag.",
+      "charge_gr": 7.9
+     },
+     "editions": 4
+    },
+    {
+     "powder": "Winchester 296",
+     "manufacturer": "Winchester",
+     "name": "296",
+     "anchored": false,
+     "rows": 197,
+     "velocity": {
+      "n": 197,
+      "median": -12.1,
+      "mae": 12.1
+     },
+     "pressure": {
+      "n": 197,
+      "median": -37.7,
+      "mae": 35.8
+     },
+     "worst_row": {
+      "err": -58.6,
+      "channel": "pressure_psi",
+      "cartridge": ".480 Ruger",
+      "charge_gr": 20.5
+     },
+     "editions": 4
+    },
+    {
+     "powder": "Hodgdon H4227",
+     "manufacturer": "Hodgdon",
+     "name": "H4227",
+     "anchored": false,
+     "rows": 266,
+     "velocity": {
+      "n": 266,
+      "median": -9.9,
+      "mae": 11.1
+     },
+     "pressure": {
+      "n": 266,
+      "median": -37.5,
+      "mae": 35.1
+     },
+     "worst_row": {
+      "err": -58.9,
+      "channel": "pressure_cup",
+      "cartridge": ".454 Casull",
+      "charge_gr": 25.5
+     },
+     "editions": 2
+    },
+    {
+     "powder": "Hodgdon H110",
+     "manufacturer": "Hodgdon",
+     "name": "H110",
+     "anchored": true,
+     "rows": 308,
+     "velocity": {
+      "n": 308,
+      "median": -8.2,
+      "mae": 9.1
+     },
+     "pressure": {
+      "n": 308,
+      "median": -35.8,
+      "mae": 33.4
+     },
+     "worst_row": {
+      "err": -60.0,
+      "channel": "pressure_psi",
+      "cartridge": ".460 S&W Mag.",
+      "charge_gr": 38.0
+     },
+     "editions": 6
+    },
+    {
+     "powder": "IMR 4227",
+     "manufacturer": "IMR",
+     "name": "4227",
+     "anchored": false,
+     "rows": 177,
+     "velocity": {
+      "n": 177,
+      "median": -1.2,
+      "mae": 7.5
+     },
+     "pressure": {
+      "n": 177,
+      "median": -33.7,
+      "mae": 32.1
+     },
+     "worst_row": {
+      "err": 53.2,
+      "channel": "velocity",
+      "cartridge": ".357 Mag.",
+      "charge_gr": 12.0
+     },
+     "editions": 7
+    },
+    {
+     "powder": "IMR 4064",
+     "manufacturer": "IMR",
+     "name": "4064",
+     "anchored": true,
+     "rows": 661,
+     "velocity": {
+      "n": 661,
+      "median": -5.9,
+      "mae": 6.2
+     },
+     "pressure": {
+      "n": 661,
+      "median": -23.3,
+      "mae": 23.4
+     },
+     "worst_row": {
+      "err": 53.7,
+      "channel": "pressure_cup",
+      "cartridge": ".25-35 Win.",
+      "charge_gr": 34.0
+     },
+     "editions": 8
+    },
+    {
+     "powder": "IMR 4895",
+     "manufacturer": "IMR",
+     "name": "4895",
+     "anchored": true,
+     "rows": 651,
+     "velocity": {
+      "n": 651,
+      "median": -6.0,
+      "mae": 6.2
+     },
+     "pressure": {
+      "n": 651,
+      "median": -22.4,
+      "mae": 22.3
+     },
+     "worst_row": {
+      "err": 45.7,
+      "channel": "pressure_cup",
+      "cartridge": ".45-70 Govt.",
+      "charge_gr": 44.2
+     },
+     "editions": 6
+    },
+    {
+     "powder": "Hodgdon Universal",
+     "manufacturer": "Hodgdon",
+     "name": "Universal",
+     "anchored": false,
+     "rows": 382,
+     "velocity": {
+      "n": 382,
+      "median": -6.3,
+      "mae": 9.4
+     },
+     "pressure": {
+      "n": 382,
+      "median": -21.5,
+      "mae": 27.4
+     },
+     "worst_row": {
+      "err": 59.4,
+      "channel": "pressure_cup",
+      "cartridge": ".44 S&W Spl.",
+      "charge_gr": 5.4
+     },
+     "editions": 5
+    },
+    {
+     "powder": "IMR 3031",
+     "manufacturer": "IMR",
+     "name": "3031",
+     "anchored": true,
+     "rows": 390,
+     "velocity": {
+      "n": 390,
+      "median": -4.2,
+      "mae": 5.3
+     },
+     "pressure": {
+      "n": 390,
+      "median": -21.4,
+      "mae": 21.9
+     },
+     "worst_row": {
+      "err": 50.6,
+      "channel": "pressure_cup",
+      "cartridge": ".45-70 Govt.",
+      "charge_gr": 45.5
+     },
+     "editions": 3
+    },
+    {
+     "powder": "Hodgdon H4831",
+     "manufacturer": "Hodgdon",
+     "name": "H4831",
+     "anchored": true,
+     "rows": 676,
+     "velocity": {
+      "n": 676,
+      "median": -5.8,
+      "mae": 6.2
+     },
+     "pressure": {
+      "n": 676,
+      "median": -21.1,
+      "mae": 22.0
+     },
+     "worst_row": {
+      "err": -52.5,
+      "channel": "pressure_psi",
+      "cartridge": "6.5 - 06",
+      "charge_gr": 44.0
+     },
+     "editions": 8
+    },
+    {
+     "powder": "Hodgdon H4198",
+     "manufacturer": "Hodgdon",
+     "name": "H4198",
+     "anchored": true,
+     "rows": 342,
+     "velocity": {
+      "n": 342,
+      "median": -2.3,
+      "mae": 6.0
+     },
+     "pressure": {
+      "n": 342,
+      "median": -19.6,
+      "mae": 24.1
+     },
+     "worst_row": {
+      "err": 57.9,
+      "channel": "pressure_cup",
+      "cartridge": ".45-70 Govt.",
+      "charge_gr": 30.0
+     },
+     "editions": 5
+    },
+    {
+     "powder": "Hodgdon Titegroup",
+     "manufacturer": "Hodgdon",
+     "name": "Titegroup",
+     "anchored": false,
+     "rows": 461,
+     "velocity": {
+      "n": 461,
+      "median": -10.4,
+      "mae": 12.5
+     },
+     "pressure": {
+      "n": 461,
+      "median": -17.9,
+      "mae": 25.6
+     },
+     "worst_row": {
+      "err": 59.6,
+      "channel": "pressure_cup",
+      "cartridge": ".357 Mag.",
+      "charge_gr": 3.0
+     },
+     "editions": 6
+    },
+    {
+     "powder": "Hodgdon H4350",
+     "manufacturer": "Hodgdon",
+     "name": "H4350",
+     "anchored": true,
+     "rows": 789,
+     "velocity": {
+      "n": 789,
+      "median": -3.7,
+      "mae": 4.6
+     },
+     "pressure": {
+      "n": 789,
+      "median": -16.9,
+      "mae": 18.6
+     },
+     "worst_row": {
+      "err": 49.1,
+      "channel": "pressure_cup",
+      "cartridge": ".348 Win.",
+      "charge_gr": 61.0
+     },
+     "editions": 8
+    },
+    {
+     "powder": "IMR 4198",
+     "manufacturer": "IMR",
+     "name": "4198",
+     "anchored": true,
+     "rows": 222,
+     "velocity": {
+      "n": 222,
+      "median": -1.6,
+      "mae": 3.7
+     },
+     "pressure": {
+      "n": 222,
+      "median": -16.9,
+      "mae": 21.0
+     },
+     "worst_row": {
+      "err": 46.0,
+      "channel": "pressure_psi",
+      "cartridge": ".45-70 Govt.",
+      "charge_gr": 39.8
+     },
+     "editions": 5
+    },
+    {
+     "powder": "IMR 8208 XBR",
+     "manufacturer": "IMR",
+     "name": "8208 XBR",
+     "anchored": true,
+     "rows": 639,
+     "velocity": {
+      "n": 639,
+      "median": -1.0,
+      "mae": 5.2
+     },
+     "pressure": {
+      "n": 639,
+      "median": -15.1,
+      "mae": 20.6
+     },
+     "worst_row": {
+      "err": 59.9,
+      "channel": "pressure_cup",
+      "cartridge": ".45-70 Govt.",
+      "charge_gr": 65.0
+     },
+     "editions": 5
+    },
+    {
+     "powder": "Hodgdon H4895",
+     "manufacturer": "Hodgdon",
+     "name": "H4895",
+     "anchored": true,
+     "rows": 837,
+     "velocity": {
+      "n": 837,
+      "median": -4.6,
+      "mae": 5.6
+     },
+     "pressure": {
+      "n": 837,
+      "median": -15.0,
+      "mae": 18.3
+     },
+     "worst_row": {
+      "err": 59.0,
+      "channel": "pressure_cup",
+      "cartridge": ".45-70 Govt.",
+      "charge_gr": 45.0
+     },
+     "editions": 7
+    },
+    {
+     "powder": "Hodgdon H322",
+     "manufacturer": "Hodgdon",
+     "name": "H322",
+     "anchored": true,
+     "rows": 339,
+     "velocity": {
+      "n": 339,
+      "median": -0.1,
+      "mae": 5.0
+     },
+     "pressure": {
+      "n": 339,
+      "median": -12.5,
+      "mae": 18.2
+     },
+     "worst_row": {
+      "err": 58.4,
+      "channel": "pressure_cup",
+      "cartridge": ".223 Rem.",
+      "charge_gr": 22.0
+     },
+     "editions": 4
+    },
+    {
+     "powder": "Hodgdon H1000",
+     "manufacturer": "Hodgdon",
+     "name": "H1000",
+     "anchored": true,
+     "rows": 553,
+     "velocity": {
+      "n": 553,
+      "median": -1.6,
+      "mae": 2.8
+     },
+     "pressure": {
+      "n": 553,
+      "median": -12.3,
+      "mae": 14.1
+     },
+     "worst_row": {
+      "err": -35.9,
+      "channel": "pressure_psi",
+      "cartridge": ".264 Win. Mag.",
+      "charge_gr": 58.5
+     },
+     "editions": 8
+    },
+    {
+     "powder": "Hodgdon HP-38",
+     "manufacturer": "Hodgdon",
+     "name": "HP-38",
+     "anchored": false,
+     "rows": 328,
+     "velocity": {
+      "n": 328,
+      "median": -3.7,
+      "mae": 8.7
+     },
+     "pressure": {
+      "n": 328,
+      "median": -11.2,
+      "mae": 23.1
+     },
+     "worst_row": {
+      "err": 59.0,
+      "channel": "pressure_cup",
+      "cartridge": ".44 S&W",
+      "charge_gr": 5.2
+     },
+     "editions": 3
+    },
+    {
+     "powder": "Hodgdon CFE-223",
+     "manufacturer": "Hodgdon",
+     "name": "CFE-223",
+     "anchored": true,
+     "rows": 419,
+     "velocity": {
+      "n": 419,
+      "median": -1.6,
+      "mae": 3.6
+     },
+     "pressure": {
+      "n": 419,
+      "median": -10.7,
+      "mae": 16.8
+     },
+     "worst_row": {
+      "err": 54.1,
+      "channel": "pressure_cup",
+      "cartridge": "6 mm PPC USA",
+      "charge_gr": 30.0
+     },
+     "editions": 7
+    },
+    {
+     "powder": "Hodgdon Varget",
+     "manufacturer": "Hodgdon",
+     "name": "Varget",
+     "anchored": true,
+     "rows": 860,
+     "velocity": {
+      "n": 860,
+      "median": 2.5,
+      "mae": 4.2
+     },
+     "pressure": {
+      "n": 860,
+      "median": 10.4,
+      "mae": 16.2
+     },
+     "worst_row": {
+      "err": 58.4,
+      "channel": "pressure_cup",
+      "cartridge": "7.62 x 54 R",
+      "charge_gr": 51.0
+     },
+     "editions": 8
+    },
+    {
+     "powder": "IMR 4166",
+     "manufacturer": "IMR",
+     "name": "4166",
+     "anchored": true,
+     "rows": 476,
+     "velocity": {
+      "n": 476,
+      "median": -0.4,
+      "mae": 3.4
+     },
+     "pressure": {
+      "n": 476,
+      "median": -9.6,
+      "mae": 12.6
+     },
+     "worst_row": {
+      "err": 51.9,
+      "channel": "pressure_psi",
+      "cartridge": ".45-70 Govt.",
+      "charge_gr": 51.0
+     },
+     "editions": 5
+    },
+    {
+     "powder": "Hodgdon Lil Gun",
+     "manufacturer": "Hodgdon",
+     "name": "Lil Gun",
+     "anchored": true,
+     "rows": 308,
+     "velocity": {
+      "n": 308,
+      "median": -4.7,
+      "mae": 6.9
+     },
+     "pressure": {
+      "n": 308,
+      "median": -9.1,
+      "mae": 19.2
+     },
+     "worst_row": {
+      "err": 59.3,
+      "channel": "pressure_cup",
+      "cartridge": ".38 Super Auto",
+      "charge_gr": 11.0
+     },
+     "editions": 6
+    },
+    {
+     "powder": "IMR 7828 SSC",
+     "manufacturer": "IMR",
+     "name": "7828 SSC",
+     "anchored": true,
+     "rows": 431,
+     "velocity": {
+      "n": 431,
+      "median": -1.1,
+      "mae": 2.8
+     },
+     "pressure": {
+      "n": 431,
+      "median": -7.2,
+      "mae": 10.2
+     },
+     "worst_row": {
+      "err": 31.8,
+      "channel": "pressure_cup",
+      "cartridge": ".416 Rigby",
+      "charge_gr": 97.5
+     },
+     "editions": 7
+    },
+    {
+     "powder": "IMR 4451",
+     "manufacturer": "IMR",
+     "name": "4451",
+     "anchored": true,
+     "rows": 512,
+     "velocity": {
+      "n": 512,
+      "median": -0.2,
+      "mae": 3.0
+     },
+     "pressure": {
+      "n": 512,
+      "median": -6.4,
+      "mae": 10.6
+     },
+     "worst_row": {
+      "err": 49.4,
+      "channel": "pressure_cup",
+      "cartridge": ".348 Win.",
+      "charge_gr": 59.5
+     },
+     "editions": 5
+    },
+    {
+     "powder": "Hodgdon H335",
+     "manufacturer": "Hodgdon",
+     "name": "H335",
+     "anchored": true,
+     "rows": 492,
+     "velocity": {
+      "n": 492,
+      "median": 0.2,
+      "mae": 4.0
+     },
+     "pressure": {
+      "n": 492,
+      "median": -4.8,
+      "mae": 10.7
+     },
+     "worst_row": {
+      "err": 59.0,
+      "channel": "pressure_psi",
+      "cartridge": ".45-70 Govt.",
+      "charge_gr": 48.0
+     },
+     "editions": 5
+    },
+    {
+     "powder": "Hodgdon Hybrid 100V",
+     "manufacturer": "Hodgdon",
+     "name": "Hybrid 100V",
+     "anchored": true,
+     "rows": 568,
+     "velocity": {
+      "n": 568,
+      "median": -0.5,
+      "mae": 2.6
+     },
+     "pressure": {
+      "n": 568,
+      "median": 4.5,
+      "mae": 11.4
+     },
+     "worst_row": {
+      "err": 51.8,
+      "channel": "pressure_cup",
+      "cartridge": ".348 Win.",
+      "charge_gr": 62.0
+     },
+     "editions": 7
+    },
+    {
+     "powder": "IMR 7977",
+     "manufacturer": "IMR",
+     "name": "7977",
+     "anchored": true,
+     "rows": 392,
+     "velocity": {
+      "n": 392,
+      "median": -1.0,
+      "mae": 2.7
+     },
+     "pressure": {
+      "n": 392,
+      "median": -4.4,
+      "mae": 8.9
+     },
+     "worst_row": {
+      "err": 51.1,
+      "channel": "pressure_psi",
+      "cartridge": ".470 N.E.",
+      "charge_gr": 114.3
+     },
+     "editions": 5
+    },
+    {
+     "powder": "IMR 4350",
+     "manufacturer": "IMR",
+     "name": "4350",
+     "anchored": true,
+     "rows": 604,
+     "velocity": {
+      "n": 604,
+      "median": 1.1,
+      "mae": 3.2
+     },
+     "pressure": {
+      "n": 604,
+      "median": 3.8,
+      "mae": 11.3
+     },
+     "worst_row": {
+      "err": 55.6,
+      "channel": "pressure_cup",
+      "cartridge": ".25-35 Win.",
+      "charge_gr": 39.0
+     },
+     "editions": 8
+    },
+    {
+     "powder": "IMR 4831",
+     "manufacturer": "IMR",
+     "name": "4831",
+     "anchored": true,
+     "rows": 548,
+     "velocity": {
+      "n": 548,
+      "median": -1.5,
+      "mae": 2.7
+     },
+     "pressure": {
+      "n": 548,
+      "median": -3.5,
+      "mae": 10.4
+     },
+     "worst_row": {
+      "err": 41.9,
+      "channel": "pressure_cup",
+      "cartridge": ".257 Roberts",
+      "charge_gr": 46.5
+     },
+     "editions": 7
+    },
+    {
+     "powder": "Hodgdon LeverEvolution",
+     "manufacturer": "Hodgdon",
+     "name": "LeverEvolution",
+     "anchored": true,
+     "rows": 45,
+     "velocity": {
+      "n": 45,
+      "median": -2.8,
+      "mae": 4.3
+     },
+     "pressure": {
+      "n": 45,
+      "median": -2.6,
+      "mae": 15.0
+     },
+     "worst_row": {
+      "err": 45.8,
+      "channel": "pressure_cup",
+      "cartridge": ".25-35 Win.",
+      "charge_gr": 34.0
+     },
+     "editions": 3
+    },
+    {
+     "powder": "Hodgdon CFE-BLK",
+     "manufacturer": "Hodgdon",
+     "name": "CFE-BLK",
+     "anchored": true,
+     "rows": 178,
+     "velocity": {
+      "n": 178,
+      "median": -2.2,
+      "mae": 4.6
+     },
+     "pressure": {
+      "n": 178,
+      "median": -2.6,
+      "mae": 18.4
+     },
+     "worst_row": {
+      "err": 48.5,
+      "channel": "pressure_psi",
+      "cartridge": ".300 AAC Blackout",
+      "charge_gr": 23.0
+     },
+     "editions": 6
+    },
+    {
+     "powder": "Hodgdon Benchmark",
+     "manufacturer": "Hodgdon",
+     "name": "Benchmark",
+     "anchored": true,
+     "rows": 481,
+     "velocity": {
+      "n": 481,
+      "median": 0.6,
+      "mae": 3.9
+     },
+     "pressure": {
+      "n": 481,
+      "median": -0.9,
+      "mae": 9.1
+     },
+     "worst_row": {
+      "err": 59.5,
+      "channel": "pressure_cup",
+      "cartridge": ".45-70 Govt.",
+      "charge_gr": 50.0
+     },
+     "editions": 5
+    },
+    {
+     "powder": "Hodgdon BL-C2",
+     "manufacturer": "Hodgdon",
+     "name": "BL-C2",
+     "anchored": true,
+     "rows": 501,
+     "velocity": {
+      "n": 501,
+      "median": 0.4,
+      "mae": 3.9
+     },
+     "pressure": {
+      "n": 501,
+      "median": 0.4,
+      "mae": 11.2
+     },
+     "worst_row": {
+      "err": 57.5,
+      "channel": "pressure_cup",
+      "cartridge": ".30-30 Win.",
+      "charge_gr": 39.0
+     },
+     "editions": 5
+    },
+    {
+     "powder": "Hodgdon Retumbo",
+     "manufacturer": "Hodgdon",
+     "name": "Retumbo",
+     "anchored": true,
+     "rows": 315,
+     "velocity": {
+      "n": 315,
+      "median": -0.0,
+      "mae": 2.4
+     },
+     "pressure": {
+      "n": 315,
+      "median": -0.0,
+      "mae": 10.0
+     },
+     "worst_row": {
+      "err": 42.9,
+      "channel": "pressure_psi",
+      "cartridge": ".470 N.E.",
+      "charge_gr": 118.0
+     },
+     "editions": 7
+    }
+   ],
+   "promotions": [
+    {
+     "date": "2026-11-10",
+     "wave": "wave 1 - graded from the battery (9 pass the promotion bar outright + 2 borderline owner calls)",
+     "count": 13,
+     "powders": [
+      "Hodgdon Benchmark",
+      "Hodgdon BL-C2",
+      "Hodgdon CFE-223",
+      "Hodgdon CFE-BLK",
+      "Hodgdon H322",
+      "Hodgdon H335",
+      "Hodgdon H4350",
+      "Hodgdon H4895",
+      "IMR 3031",
+      "IMR 4198",
+      "IMR 4350",
+      "IMR 4895",
+      "IMR 8208 XBR"
+     ],
+     "card": "t_485a28c5"
+    },
+    {
+     "date": "2026-11-10",
+     "wave": "wave 2 - after their BA calibration rows shipped (fit lane holdout-clean, freeze lens clear)",
+     "count": 9,
+     "powders": [
+      "Hodgdon Varget",
+      "IMR 4166",
+      "Hodgdon H1000",
+      "IMR 7977",
+      "IMR 4451",
+      "Hodgdon Retumbo",
+      "IMR 7828 SSC",
+      "IMR 4831",
+      "Hodgdon Hybrid 100V"
+     ],
+     "card": "t_485a28c5"
+    }
+   ]
+  },
+  "manual_corpus_winacc": {
+   "basis": "Per-powder disclosure for the Winchester / Accurate / Ramshot expansion corpus (their load tables in the same nine Annual Manual editions AM17-AM25, graded by the same pipeline: loads verified identical in at least two editions, at each load's printed charge, bullet and barrel). Same trustworthy subset rule as every other published figure (suspect rows excluded). 'Calibrated' = burn-rate calibration entry in the engine's serving calibration table, same identity the calculator marks loads with; a row marked 'no' runs the engine's default physics and says so here. 'Editions' = number of manual editions the powder's graded loads were verified across. Medians and mean absolute errors use the same signed convention as the top-level figures (negative = model low); pressure figures pool crusher (CUP) and transducer (PSI) printings, each compared as printed - a comparison against printings, not an accuracy claim.",
+   "sorted_by": "largest absolute channel median, worst first",
+   "anchored_meaning": "burn-rate calibration table entry (manufacturer + name)",
+   "corpus": {
+    "name": "Winchester / Accurate / Ramshot load tables, Annual Manuals AM17-AM25 (nine editions)",
+    "card": "t_9a6ac20a",
+    "rows_printed": 21085,
+    "rows_verified": 4366,
+    "rows_simulated": 4032,
+    "verified_multi_edition": 4366,
+    "editions_extracted": 9,
+    "editions_note": "Nine editions extracted; Western-brand tables appear from AM22 on, so AM22-25 are the new held-out print channel for these powders. AM25 prints 'Nitro 100 NF' (a different product; left out of lane)."
+   },
+   "engine_version": "v1.1.14",
+   "engine_sha": "41ff483b19877bb515fe3381d84a1c62277bc1ea3ce7115964aef961202f25ea",
+   "count": 18,
+   "rows": [
+    {
+     "powder": "Accurate No 7",
+     "manufacturer": "Accurate",
+     "name": "No 7",
+     "anchored": false,
+     "rows": 174,
+     "velocity": {
+      "n": 174,
+      "median": -10.3,
+      "mae": 10.9
+     },
+     "pressure": {
+      "n": 174,
+      "median": -54.5,
+      "mae": 49.9
+     },
+     "worst_row": {
+      "err": -59.8,
+      "channel": "pressure_psi",
+      "cartridge": "10 mm Auto",
+      "charge_gr": 9.8
+     },
+     "editions": 2
+    },
+    {
+     "powder": "Accurate 2015",
+     "manufacturer": "Accurate",
+     "name": "2015",
+     "anchored": false,
+     "rows": 112,
+     "velocity": {
+      "n": 112,
+      "median": -10.4,
+      "mae": 10.0
+     },
+     "pressure": {
+      "n": 112,
+      "median": -45.9,
+      "mae": 40.2
+     },
+     "worst_row": {
+      "err": -50.1,
+      "channel": "pressure_psi",
+      "cartridge": ".308 Win.",
+      "charge_gr": 36.5
+     },
+     "editions": 2
+    },
+    {
+     "powder": "Accurate 5744",
+     "manufacturer": "Accurate",
+     "name": "5744",
+     "anchored": false,
+     "rows": 225,
+     "velocity": {
+      "n": 225,
+      "median": -6.4,
+      "mae": 7.9
+     },
+     "pressure": {
+      "n": 225,
+      "median": -41.9,
+      "mae": 40.2
+     },
+     "worst_row": {
+      "err": -59.7,
+      "channel": "pressure_psi",
+      "cartridge": ".460 S&W Mag.",
+      "charge_gr": 34.0
+     },
+     "editions": 3
+    },
+    {
+     "powder": "Accurate Solo 1000 (approx.)",
+     "manufacturer": "Accurate",
+     "name": "Solo 1000 (approx.)",
+     "anchored": false,
+     "rows": 91,
+     "velocity": {
+      "n": 91,
+      "median": -15.6,
+      "mae": 17.8
+     },
+     "pressure": {
+      "n": 91,
+      "median": -41.9,
+      "mae": 40.6
+     },
+     "worst_row": {
+      "err": -59.7,
+      "channel": "pressure_psi",
+      "cartridge": ".45 Colt",
+      "charge_gr": 6.4
+     },
+     "editions": 2,
+     "note": "borderline promotion (owner standing approval 2026-11-10): thin fit set (4 rows) and one weak holdout channel (-20.8% batch1_pages); unanchored, runs default physics - expect a wider miss than the calibrated powders"
+    },
+    {
+     "powder": "Ramshot True Blue",
+     "manufacturer": "Ramshot",
+     "name": "True Blue",
+     "anchored": false,
+     "rows": 206,
+     "velocity": {
+      "n": 206,
+      "median": -8.1,
+      "mae": 9.0
+     },
+     "pressure": {
+      "n": 206,
+      "median": -40.7,
+      "mae": 38.7
+     },
+     "worst_row": {
+      "err": -59.4,
+      "channel": "pressure_psi",
+      "cartridge": ".454 Casull",
+      "charge_gr": 16.0
+     },
+     "editions": 2
+    },
+    {
+     "powder": "Winchester 296",
+     "manufacturer": "Winchester",
+     "name": "296",
+     "anchored": false,
+     "rows": 154,
+     "velocity": {
+      "n": 154,
+      "median": -13.5,
+      "mae": 12.8
+     },
+     "pressure": {
+      "n": 154,
+      "median": -40.5,
+      "mae": 38.0
+     },
+     "worst_row": {
+      "err": -58.6,
+      "channel": "pressure_psi",
+      "cartridge": ".480 Ruger",
+      "charge_gr": 20.5
+     },
+     "editions": 2
+    },
+    {
+     "powder": "Winchester AutoComp",
+     "manufacturer": "Winchester",
+     "name": "AutoComp",
+     "anchored": true,
+     "rows": 293,
+     "velocity": {
+      "n": 293,
+      "median": -12.6,
+      "mae": 13.1
+     },
+     "pressure": {
+      "n": 293,
+      "median": -39.8,
+      "mae": 36.7
+     },
+     "worst_row": {
+      "err": -59.8,
+      "channel": "pressure_psi",
+      "cartridge": ".327 Fed. Mag.",
+      "charge_gr": 7.0
+     },
+     "editions": 5
+    },
+    {
+     "powder": "Winchester 748",
+     "manufacturer": "Winchester",
+     "name": "748",
+     "anchored": true,
+     "rows": 140,
+     "velocity": {
+      "n": 140,
+      "median": -7.8,
+      "mae": 7.1
+     },
+     "pressure": {
+      "n": 140,
+      "median": -34.6,
+      "mae": 32.4
+     },
+     "worst_row": {
+      "err": -52.9,
+      "channel": "pressure_psi",
+      "cartridge": "6 mm Rem.",
+      "charge_gr": 35.0
+     },
+     "editions": 3
+    },
+    {
+     "powder": "Accurate No 2",
+     "manufacturer": "Accurate",
+     "name": "No 2",
+     "anchored": false,
+     "rows": 196,
+     "velocity": {
+      "n": 196,
+      "median": 1.4,
+      "mae": 5.3
+     },
+     "pressure": {
+      "n": 196,
+      "median": -33.2,
+      "mae": 29.4
+     },
+     "worst_row": {
+      "err": -52.0,
+      "channel": "pressure_psi",
+      "cartridge": ".357 Mag.",
+      "charge_gr": 5.4
+     },
+     "editions": 2
+    },
+    {
+     "powder": "Accurate 4350",
+     "manufacturer": "Accurate",
+     "name": "4350",
+     "anchored": false,
+     "rows": 280,
+     "velocity": {
+      "n": 280,
+      "median": -11.8,
+      "mae": 11.6
+     },
+     "pressure": {
+      "n": 280,
+      "median": -32.9,
+      "mae": 32.0
+     },
+     "worst_row": {
+      "err": -45.1,
+      "channel": "pressure_psi",
+      "cartridge": ".270 Win.",
+      "charge_gr": 49.6
+     },
+     "editions": 2
+    },
+    {
+     "powder": "Ramshot X-Terminator",
+     "manufacturer": "Ramshot",
+     "name": "X-Terminator",
+     "anchored": false,
+     "rows": 130,
+     "velocity": {
+      "n": 130,
+      "median": -6.3,
+      "mae": 7.4
+     },
+     "pressure": {
+      "n": 130,
+      "median": -32.5,
+      "mae": 28.8
+     },
+     "worst_row": {
+      "err": -41.0,
+      "channel": "pressure_psi",
+      "cartridge": ".308 Win.",
+      "charge_gr": 48.1
+     },
+     "editions": 2
+    },
+    {
+     "powder": "Accurate 1680",
+     "manufacturer": "Accurate",
+     "name": "1680",
+     "anchored": true,
+     "rows": 110,
+     "velocity": {
+      "n": 110,
+      "median": -3.5,
+      "mae": 5.2
+     },
+     "pressure": {
+      "n": 110,
+      "median": -31.3,
+      "mae": 30.2
+     },
+     "worst_row": {
+      "err": -52.3,
+      "channel": "pressure_psi",
+      "cartridge": ".460 S&W Mag.",
+      "charge_gr": 39.5
+     },
+     "editions": 3
+    },
+    {
+     "powder": "Ramshot Silhouette",
+     "manufacturer": "Ramshot",
+     "name": "Silhouette",
+     "anchored": false,
+     "rows": 190,
+     "velocity": {
+      "n": 190,
+      "median": -2.9,
+      "mae": 6.1
+     },
+     "pressure": {
+      "n": 190,
+      "median": -28.1,
+      "mae": 23.1
+     },
+     "worst_row": {
+      "err": -47.8,
+      "channel": "pressure_psi",
+      "cartridge": ".40 S&W",
+      "charge_gr": 4.9
+     },
+     "editions": 2
+    },
+    {
+     "powder": "Ramshot Enforcer",
+     "manufacturer": "Ramshot",
+     "name": "Enforcer",
+     "anchored": true,
+     "rows": 194,
+     "velocity": {
+      "n": 194,
+      "median": -2.6,
+      "mae": 5.6
+     },
+     "pressure": {
+      "n": 194,
+      "median": -17.6,
+      "mae": 19.3
+     },
+     "worst_row": {
+      "err": -42.4,
+      "channel": "pressure_psi",
+      "cartridge": ".500 S&W Mag.",
+      "charge_gr": 37.5
+     },
+     "editions": 3
+    },
+    {
+     "powder": "Winchester 231",
+     "manufacturer": "Winchester",
+     "name": "231",
+     "anchored": false,
+     "rows": 294,
+     "velocity": {
+      "n": 294,
+      "median": -2.9,
+      "mae": 7.6
+     },
+     "pressure": {
+      "n": 294,
+      "median": -15.7,
+      "mae": 21.9
+     },
+     "worst_row": {
+      "err": 56.2,
+      "channel": "pressure_cup",
+      "cartridge": ".38 S&W",
+      "charge_gr": 2.6
+     },
+     "editions": 5,
+     "note": "borderline promotion (owner standing approval 2026-11-10): median excellent but misses the spread bars - MAE 7.5 vs the 7 bar, 70% within +/-10% vs the 80% bar; unanchored, runs default physics"
+    },
+    {
+     "powder": "Accurate 4064",
+     "manufacturer": "Accurate",
+     "name": "4064",
+     "anchored": true,
+     "rows": 184,
+     "velocity": {
+      "n": 184,
+      "median": 1.1,
+      "mae": 3.9
+     },
+     "pressure": {
+      "n": 184,
+      "median": -13.9,
+      "mae": 13.3
+     },
+     "worst_row": {
+      "err": 41.8,
+      "channel": "pressure_psi",
+      "cartridge": ".30-30 Win.",
+      "charge_gr": 27.0
+     },
+     "editions": 3
+    },
+    {
+     "powder": "Winchester 760",
+     "manufacturer": "Winchester",
+     "name": "760",
+     "anchored": true,
+     "rows": 561,
+     "velocity": {
+      "n": 561,
+      "median": -4.5,
+      "mae": 4.5
+     },
+     "pressure": {
+      "n": 561,
+      "median": -10.5,
+      "mae": 13.0
+     },
+     "worst_row": {
+      "err": -36.9,
+      "channel": "pressure_psi",
+      "cartridge": ".30-06 Spring.",
+      "charge_gr": 46.4
+     },
+     "editions": 7
+    },
+    {
+     "powder": "Winchester StaBall 6.5",
+     "manufacturer": "Winchester",
+     "name": "StaBall 6.5",
+     "anchored": true,
+     "rows": 391,
+     "velocity": {
+      "n": 391,
+      "median": 0.5,
+      "mae": 3.2
+     },
+     "pressure": {
+      "n": 391,
+      "median": 9.5,
+      "mae": 12.8
+     },
+     "worst_row": {
+      "err": 48.6,
+      "channel": "pressure_psi",
+      "cartridge": "6 mm ARC",
+      "charge_gr": 27.2
+     },
+     "editions": 5
+    }
+   ],
+   "promotions": [
+    {
+     "date": "2026-11-10",
+     "wave": "wave 3 - Winchester 760 battery pass outright; StaBall 6.5, 4064, Enforcer, 3100, 1680 after their fitted BA rows shipped; 231 + Solo 1000 borderline owner-approved (unanchored, miss disclosed on the row)",
+     "count": 8,
+     "powders": [
+      "Winchester 760",
+      "Winchester 231",
+      "Winchester StaBall 6.5",
+      "Accurate 4064",
+      "Ramshot Enforcer",
+      "Accurate 3100",
+      "Accurate 1680",
+      "Accurate Solo 1000 (approx.)"
+     ],
+     "card": "t_1876795b"
+    }
+   ],
+   "refits": [
+    {
+     "powder": "Accurate 4064",
+     "date": "2026-11-10",
+     "before_median": -9.9,
+     "after_median": 1.1,
+     "note": "donor-fit mis-fit (1.8180/13.2570) replaced by measured BA fit 2.65/7.76; fit-lane holdout +0.3/5.7"
+    },
+    {
+     "powder": "Ramshot Enforcer",
+     "date": "2026-11-10",
+     "before_median": -13.1,
+     "after_median": -2.6,
+     "note": "grt-anchored mis-fit (1.5730/5.0362) replaced by measured BA fit 2.65/4.50; fit-lane holdout -3.1/5.4"
+    }
+   ]
+  },
+  "manual_corpus_lyman48": {
+   "basis": "Per-powder disclosure for the Lyman Reloading Handbook 48th Edition (2002) corpus - a third-party laboratory data lane, one printed edition, graded at each max load's printed charge, bullet and barrel (start charges held out as verification evidence). Pressure figures stay in their printed unit class (C.U.P. vs P.S.I.), never crosswalked. The print-verification clause is scoped per evidence type (owner decision 2026-11-11): velocity rows carry multi-edition Vihtavuori guide verification from the fit lane - the calibration rows were fitted on Vihtavuori's own modern guide editions, so this 2002 lab fixture is a held-out source - while the pressure rows are single-edition (Lyman 48th lab data, 2002, single source) and every promoted powder's line says so. Same trustworthy subset rule as every other published figure (suspect rows excluded). 'Calibrated' = burn-rate calibration entry in the engine's serving calibration table, same identity the calculator marks loads with; a row marked 'no' runs the engine's default physics and says so here. 'Editions' = number of manual editions the powder's graded loads were verified across (1 everywhere in this segment: the lane's print source is a single edition). Medians and mean absolute errors use the same signed convention as the top-level figures (negative = model low); pressure figures pool crusher (CUP) and transducer (PSI) printings, each compared as printed - a comparison against printings, not an accuracy claim.",
+   "sorted_by": "largest absolute channel median, worst first",
+   "anchored_meaning": "burn-rate calibration table entry (manufacturer + name)",
+   "corpus": {
+    "name": "Lyman Reloading Handbook, 48th Edition (2002) load tables - third-party laboratory data",
+    "card": "t_4930fd36",
+    "rows_extracted_halves": 536,
+    "rows_max_half": 264,
+    "rows_simulated": 228,
+    "editions_extracted": 1,
+    "edition": "lyman48-2002",
+    "source_sha256": "f2767536bf71035949e5a4f15aae7fe35da5f0aeb21ce9c27eea77ee25560104",
+    "extraction_note": "Owner-supplied ABBYY OCR text; 39 defect rows set aside, 4 flagged decimal repairs, 95 shape-inferred rows, 57 unit inferences (all flagged per row). Max halves only; start halves held out as verification evidence. Pressure lanes are per unit class (CUP vs PSI), never crosswalked (policy 1)."
+   },
+   "engine_version": "v1.1.14",
+   "engine_sha": "41ff483b19877bb515fe3381d84a1c62277bc1ea3ce7115964aef961202f25ea",
+   "count": 12,
+   "rows": [
+    {
+     "powder": "Vihtavuori N170",
+     "manufacturer": "Vihtavuori",
+     "name": "N170",
+     "anchored": false,
+     "rows": 4,
+     "velocity": {
+      "n": 4,
+      "median": -21.9,
+      "mae": 21.7
+     },
+     "pressure": {
+      "n": 4,
+      "median": -44.7,
+      "mae": 44.7
+     },
+     "worst_row": {
+      "err": -47.3,
+      "channel": "pressure_psi",
+      "cartridge": "7 mm STW",
+      "charge_gr": 74.0
+     },
+     "editions": 1,
+     "note": "graded HOLD: no BA calibration row exists - pressure lanes fail uncalibrated (PSI -44.7%) and velocity is -21.9% median."
+    },
+    {
+     "powder": "Vihtavuori N105",
+     "manufacturer": "Vihtavuori",
+     "name": "N105",
+     "anchored": false,
+     "rows": 3,
+     "velocity": {
+      "n": 3,
+      "median": -7.2,
+      "mae": 6.2
+     },
+     "pressure": {
+      "n": 3,
+      "median": -39.1,
+      "mae": 34.4
+     },
+     "worst_row": {
+      "err": -40.1,
+      "channel": "pressure_psi",
+      "cartridge": ".357 SIG",
+      "charge_gr": 12.0
+     },
+     "editions": 1,
+     "note": "graded HOLD (pistol/magnum low-fill regime): Lyman pressure coverage too thin (n=3 rows total) and no BA row."
+    },
+    {
+     "powder": "Vihtavuori N110",
+     "manufacturer": "Vihtavuori",
+     "name": "N110",
+     "anchored": false,
+     "rows": 6,
+     "velocity": {
+      "n": 6,
+      "median": -8.9,
+      "mae": 8.4
+     },
+     "pressure": {
+      "n": 2,
+      "median": -31.9,
+      "mae": 31.9
+     },
+     "worst_row": {
+      "err": -35.4,
+      "channel": "pressure_cup",
+      "cartridge": ".38 Special",
+      "charge_gr": 19.8
+     },
+     "editions": 1,
+     "note": "graded HOLD (pistol/magnum low-fill regime): Lyman pressure coverage too thin (n=6 rows, CUP -31.9%) and no BA row."
+    },
+    {
+     "powder": "Vihtavuori N135",
+     "manufacturer": "Vihtavuori",
+     "name": "N135",
+     "anchored": false,
+     "rows": 13,
+     "velocity": {
+      "n": 13,
+      "median": 3.8,
+      "mae": 4.0
+     },
+     "pressure": {
+      "n": 9,
+      "median": 28.9,
+      "mae": 23.6
+     },
+     "worst_row": {
+      "err": 31.4,
+      "channel": "pressure_cup",
+      "cartridge": ".35 Whelen",
+      "charge_gr": 59.0
+     },
+     "editions": 1,
+     "note": "graded HOLD (report promotion-report-lyman48-2026-11-11): velocity passes but pressure FAILS - CUP median +28.96%, quarantine 3/11 = 27% against the ~4% bar, PSI n=1. No calibration row ships; runs default physics."
+    },
+    {
+     "powder": "Vihtavuori N130",
+     "manufacturer": "Vihtavuori",
+     "name": "N130",
+     "anchored": false,
+     "rows": 22,
+     "velocity": {
+      "n": 22,
+      "median": -11.0,
+      "mae": 11.5
+     },
+     "pressure": {
+      "n": 21,
+      "median": -27.6,
+      "mae": 27.7
+     },
+     "worst_row": {
+      "err": 41.7,
+      "channel": "pressure_cup",
+      "cartridge": ".45-70 Govt.",
+      "charge_gr": 40.0
+     },
+     "editions": 1,
+     "note": "graded HOLD: no BA calibration row exists, so the pressure lanes run uncalibrated and fail (-28.6% CUP / -20.1% PSI); velocity -11.0% median. Needs a fit lane first."
+    },
+    {
+     "powder": "Vihtavuori N320",
+     "manufacturer": "Vihtavuori",
+     "name": "N320",
+     "anchored": false,
+     "rows": 15,
+     "velocity": {
+      "n": 15,
+      "median": -6.1,
+      "mae": 7.6
+     },
+     "pressure": {
+      "n": 3,
+      "median": 25.2,
+      "mae": 23.3
+     },
+     "worst_row": {
+      "err": 28.0,
+      "channel": "pressure_cup",
+      "cartridge": ".45 Auto",
+      "charge_gr": 5.7
+     },
+     "editions": 1,
+     "note": "graded HOLD: no BA calibration row and thin coverage (CUP n=3, +25.2% median uncalibrated)."
+    },
+    {
+     "powder": "Vihtavuori N133",
+     "manufacturer": "Vihtavuori",
+     "name": "N133",
+     "anchored": false,
+     "rows": 6,
+     "velocity": {
+      "n": 6,
+      "median": 6.0,
+      "mae": 7.2
+     },
+     "pressure": {
+      "n": 4,
+      "median": 23.2,
+      "mae": 24.4
+     },
+     "worst_row": {
+      "err": 31.1,
+      "channel": "pressure_cup",
+      "cartridge": ".35 Rem.",
+      "charge_gr": 35.5
+     },
+     "editions": 1,
+     "note": "graded HOLD: velocity marginal (+6.15% median is over the 6% bar; 57.1% within +/-10% vs the 80% bar) and pressure lanes too thin (CUP n=2, PSI n=3). No calibration row ships."
+    },
+    {
+     "powder": "Vihtavuori N340",
+     "manufacturer": "Vihtavuori",
+     "name": "N340",
+     "anchored": false,
+     "rows": 34,
+     "velocity": {
+      "n": 34,
+      "median": -3.6,
+      "mae": 7.4
+     },
+     "pressure": {
+      "n": 24,
+      "median": -22.5,
+      "mae": 22.6
+     },
+     "worst_row": {
+      "err": -43.4,
+      "channel": "pressure_cup",
+      "cartridge": ".38 Special",
+      "charge_gr": 9.0
+     },
+     "editions": 1,
+     "note": "graded HOLD: no BA calibration row exists - pressure lanes run uncalibrated and fail (CUP -22.3%, PSI -32.4% on n=2); velocity -3.6% median is fine but pressure is the gate."
+    },
+    {
+     "powder": "Vihtavuori N150",
+     "manufacturer": "Vihtavuori",
+     "name": "N150",
+     "anchored": true,
+     "rows": 20,
+     "velocity": {
+      "n": 20,
+      "median": -0.6,
+      "mae": 2.0
+     },
+     "pressure": {
+      "n": 17,
+      "median": -9.4,
+      "mae": 9.7
+     },
+     "worst_row": {
+      "err": 15.0,
+      "channel": "pressure_cup",
+      "cartridge": "7 x 57",
+      "charge_gr": 44.0
+     },
+     "editions": 1,
+     "note": "promoted wave 4 (card t_75cf1b78, owner clause decision 2026-11-11): pressure evidence is Lyman 48th lab data (2002), single source - disclosed here per the >=2-edition clause scoped per evidence type; velocity rows carry multi-edition Vihtavuori guide verification from the Lane C fit lane"
+    },
+    {
+     "powder": "Vihtavuori N140",
+     "manufacturer": "Vihtavuori",
+     "name": "N140",
+     "anchored": true,
+     "rows": 40,
+     "velocity": {
+      "n": 40,
+      "median": 1.1,
+      "mae": 4.6
+     },
+     "pressure": {
+      "n": 28,
+      "median": 7.9,
+      "mae": 11.5
+     },
+     "worst_row": {
+      "err": 55.8,
+      "channel": "velocity",
+      "cartridge": ".303 British",
+      "charge_gr": 43.3
+     },
+     "editions": 1,
+     "note": "promoted wave 4 (card t_75cf1b78, owner clause decision 2026-11-11): pressure evidence is Lyman 48th lab data (2002), single source - disclosed here per the >=2-edition clause scoped per evidence type; velocity rows carry multi-edition Vihtavuori guide verification from the Lane C fit lane"
+    },
+    {
+     "powder": "Vihtavuori N165",
+     "manufacturer": "Vihtavuori",
+     "name": "N165",
+     "anchored": true,
+     "rows": 10,
+     "velocity": {
+      "n": 10,
+      "median": -1.3,
+      "mae": 1.7
+     },
+     "pressure": {
+      "n": 10,
+      "median": -4.2,
+      "mae": 4.5
+     },
+     "worst_row": {
+      "err": -14.9,
+      "channel": "pressure_psi",
+      "cartridge": ".338 Rem. Ultra Mag.",
+      "charge_gr": 85.0
+     },
+     "editions": 1,
+     "note": "promoted wave 4 (card t_75cf1b78, owner clause decision 2026-11-11): pressure evidence is Lyman 48th lab data (2002), single source - disclosed here per the >=2-edition clause scoped per evidence type; velocity rows carry multi-edition Vihtavuori guide verification from the Lane C fit lane"
+    },
+    {
+     "powder": "Vihtavuori N160",
+     "manufacturer": "Vihtavuori",
+     "name": "N160",
+     "anchored": true,
+     "rows": 51,
+     "velocity": {
+      "n": 51,
+      "median": -0.2,
+      "mae": 2.6
+     },
+     "pressure": {
+      "n": 41,
+      "median": -2.5,
+      "mae": 7.6
+     },
+     "worst_row": {
+      "err": 31.6,
+      "channel": "pressure_cup",
+      "cartridge": "7 x 57",
+      "charge_gr": 48.7
+     },
+     "editions": 1,
+     "note": "promoted wave 4 (card t_75cf1b78, owner clause decision 2026-11-11): pressure evidence is Lyman 48th lab data (2002), single source - disclosed here per the >=2-edition clause scoped per evidence type; velocity rows carry multi-edition Vihtavuori guide verification from the Lane C fit lane"
+    }
+   ],
+   "promotions": [
+    {
+     "date": "2026-11-11",
+     "wave": "wave 4 - held-out-source confirmation of the Lane C fits: velocity median -14.97 -> +1.09 (control -> treated on the Lyman 48th fixtures)",
+     "count": 1,
+     "powders": [
+      "Vihtavuori N140"
+     ],
+     "card": "t_75cf1b78"
+    },
+    {
+     "date": "2026-11-11",
+     "wave": "wave 4 - held-out-source confirmation of the Lane C fits: velocity median -15.87 -> -0.56 (control -> treated on the Lyman 48th fixtures)",
+     "count": 1,
+     "powders": [
+      "Vihtavuori N150"
+     ],
+     "card": "t_75cf1b78"
+    },
+    {
+     "date": "2026-11-11",
+     "wave": "wave 4 - held-out-source confirmation of the Lane C fits: velocity median -20.16 -> -0.25 (control -> treated on the Lyman 48th fixtures)",
+     "count": 1,
+     "powders": [
+      "Vihtavuori N160"
+     ],
+     "card": "t_75cf1b78"
+    },
+    {
+     "date": "2026-11-11",
+     "wave": "wave 4 - held-out-source confirmation of the Lane C fits: velocity median -19.89 -> -1.32 (control -> treated on the Lyman 48th fixtures)",
+     "count": 1,
+     "powders": [
+      "Vihtavuori N165"
+     ],
+     "card": "t_75cf1b78"
+    }
+   ]
+  },
+  "manual_corpus_am_imr8133": {
+   "basis": "Per-powder disclosure for the IMR 8133 confirmation lane - the Annual Manuals Hodgdon/IMR load tables (nine editions AM17-AM25), a powder that was unservable when the Hodgdon lane graded its corpus and only became gradeable once GRT lot 2021-08-29 entered the extract (Gate 0, desk study 2026-11-14). Loads graded only where verified identical in at least two editions, at each printed charge, bullet and barrel, with the promoted burn-rate calibration row ACTIVE (wave 5). The fit set behind the row is thin - 24 rows, 3 cartridges, a single edition (AM21) - and is disclosed here by design: the promotion gate is the FULL AM17-AM25 corpus battery (240 rows, 21 cartridges, 3 holdout editions, both pressure lanes), whose holdout reproduces the preregistered fit evidence exactly. Same trustworthy subset rule as every other published figure (suspect rows excluded). 'Calibrated' = burn-rate calibration entry in the engine's serving calibration table, same identity the calculator marks loads with. 'Editions' = number of manual editions the powder's graded loads were verified across. Medians and mean absolute errors use the same signed convention as the top-level figures (negative = model low); pressure figures pool crusher (CUP) and transducer (PSI) printings, each compared as printed - a comparison against printings, not an accuracy claim.",
+   "sorted_by": "largest absolute channel median, worst first",
+   "anchored_meaning": "burn-rate calibration table entry (manufacturer + name)",
+   "corpus": {
+    "name": "IMR 8133 load tables, Annual Manuals AM17-AM25 (nine editions) - win-acc lane positioned extraction, Hodgdon/IMR brand filter",
+    "card": "donor-fit-tg8133-2026-11-14 (wave 5)",
+    "rows_printed": 1012,
+    "rows_verified": 240,
+    "rows_simulated": 240,
+    "verified_multi_edition": 240,
+    "editions_extracted": 4,
+    "editions": [
+     "AM18",
+     "AM19",
+     "AM20",
+     "AM21"
+    ],
+    "cartridges": 24,
+    "lot_of_record": "IMR 8133 lot 2021-08-29 (GRT id 244, mode=\"\", Qlty 0.15, Lp=2222)",
+    "extraction_note": "Half-rows (start+max) from the win-acc lane AM17-AM25 extraction; loads verified by the phase-5 >=2-edition identity gate (cartridge, powder, bullet gr, charge, comp, vel, pres, unit, barrel); CIP mapping + unanimous-print barrel imputation per the hodgdon-lane machinery of record. Evidence: state/donor-fit-evidence-titegroup-8133-2026-11-14.md.",
+    "battery_note": "Confirmation battery (2026-11-14): all 240 verified half-rows graded with the candidate BA row IMR,8133,1.7500,7.7600 ACTIVE in the serving calibration table; 0 non-OK sims; holdout (n=216, AM18/19/20) reproduces the prereg evidence byte-for-byte (vel median +0.27, MAE 2.81, w5 85.2, w10 99.5, worst 13.97; PSI +2.75 q0; CUP +21.52 q0); full-corpus battery 0 quarantines. This residual file IS the row-active ship battery."
+   },
+   "engine_version": "v1.1.14",
+   "engine_sha": "41ff483b19877bb515fe3381d84a1c62277bc1ea3ce7115964aef961202f25ea",
+   "count": 1,
+   "rows": [
+    {
+     "powder": "IMR 8133",
+     "manufacturer": "IMR",
+     "name": "8133",
+     "anchored": true,
+     "rows": 240,
+     "velocity": {
+      "n": 240,
+      "median": 0.2,
+      "mae": 2.8
+     },
+     "pressure": {
+      "n": 240,
+      "median": 6.8,
+      "mae": 11.3
+     },
+     "worst_row": {
+      "err": 43.4,
+      "channel": "pressure_cup",
+      "cartridge": ".300 Weath. Mag.",
+      "charge_gr": 81.6
+     },
+     "editions": 4,
+     "note": "promoted wave 5 (owner standing authority 2026-11-14: \"if it meets our standards it ships\"): BA row is the donor-fit verbatim (Retumbo 1.7500/7.7600, identity-twin) coinciding exactly with the unanchored grid argmin. Fit set is thin (24 rows, 3 cartridges, single edition AM21) - disclosed; the gate is the full AM17-AM25 corpus battery (240 rows), which it passes with zero quarantines."
+    }
+   ],
+   "promotions": [
+    {
+     "wave": 5,
+     "date": "2026-11-14",
+     "powder": "IMR 8133",
+     "ba_row": "IMR,8133,1.7500,7.7600",
+     "catalogue": "43 -> 44",
+     "evidence": [
+      "state/donor-fit-evidence-titegroup-8133-2026-11-14.md",
+      "state/confirm_battery_8133.json"
+     ],
+     "note": "holdout vel median +0.27 / MAE 2.81 / w10 99.5 (control -17.13 / 16.82 / 1.4); freeze lens clear; zero quarantines on the full corpus"
+    }
+   ]
+  },
+  "manual_corpus_am_magpro": {
+   "basis": "Per-powder disclosure for the Ramshot MagPro confirmation lane - the Annual Manuals Ramshot load tables (AM22-AM25), a powder with no GRT lot at all when the Ramshot lane graded its corpus and only gradeable once the annotated identity-twin carrier lot id=722 (byte-clone of served Ramshot Magnum lot 2021-01-07, validated 119/119 exact against true Magnum-served physics) entered the extract (Gate 0, wave 7, 2026-11-16). Loads graded only where verified identical in at least two editions, at each printed charge, bullet and barrel, with the promoted burn-rate calibration row ACTIVE (donor Ramshot Magnum verbatim 1.5152/13.4070). The fit set behind the row is thin - 41 rows, 6 cartridges, a single edition (AM23; the Ramshot tables debut in AM22, so AM21 holds none) - and is disclosed here by design: the promotion gate is the FULL AM22-AM25 corpus battery (355 rows, 18 cartridges, holdout n=314), whose holdout reproduces the preregistered fit evidence exactly. Same trustworthy subset rule as every other published figure (suspect rows excluded). 'Calibrated' = burn-rate calibration entry in the engine's serving calibration table, same identity the calculator marks loads with. 'Editions' = number of manual editions the powder's graded loads were verified across. Medians and mean absolute errors use the same signed convention as the top-level figures (negative = model low); pressure figures pool crusher (CUP) and transducer (PSI) printings, each compared as printed - a comparison against printings, not an accuracy claim.",
+   "sorted_by": "largest absolute channel median, worst first",
+   "anchored_meaning": "burn-rate calibration table entry (manufacturer + name)",
+   "corpus": {
+    "name": "Ramshot MagPro load tables, Annual Manuals AM22-AM25 (win-acc corpus extraction, ramshot lane; earliest-edition-anchored identity gate)",
+    "card": "pressure-source wave 7 (2026-11-16)",
+    "rows_printed": 647,
+    "rows_verified": 355,
+    "rows_simulated": 355,
+    "verified_multi_edition": 355,
+    "editions_extracted": 4,
+    "editions": [
+     "AM22",
+     "AM23",
+     "AM24",
+     "AM25"
+    ],
+    "cartridges": 18,
+    "lot_of_record": "Ramshot MagPro carrier lot id=722: annotated identity-twin byte-clone of served Ramshot Magnum lot 2021-01-07 (id 360, mode=\"\", Qlty 0.3); MagPro has no native GRT lot (Gate 0). Carrier validated 119/119 exact muzzle-velocity + pressure vs true Magnum-served physics.",
+    "extraction_note": "Half-rows (start+max) from the AM22-AM25 Ramshot tables (sources/ramshot-lane/verify_ramshot.py, win-acc verify_am.py machinery verbatim); loads verified by the phase-5 >=2-edition identity gate; CIP mapping + unanimous-print barrel imputation. Evidence: state/fit_evidence_w7_ramshot.json.",
+    "battery_note": "Confirmation battery (2026-11-16): all 355 verified half-rows graded with the candidate BA row Ramshot,MagPro,1.5152,13.4070 ACTIVE; holdout (n=314, AM22) reproduces the prereg evidence byte-for-byte (vel median +0.21, MAE 3.11, w5 82.5, w10 98.4, worst 13.68; PSI median -7.03, q0; control -11.79/11.97); full-corpus battery 0 quarantines. This residual file IS the row-active ship battery."
+   },
+   "engine_version": "v1.1.14",
+   "engine_sha": "41ff483b19877bb515fe3381d84a1c62277bc1ea3ce7115964aef961202f25ea",
+   "count": 1,
+   "rows": [
+    {
+     "powder": "Ramshot MagPro",
+     "manufacturer": "Ramshot",
+     "name": "MagPro",
+     "anchored": true,
+     "rows": 355,
+     "velocity": {
+      "n": 355,
+      "median": -0.2,
+      "mae": 3.1
+     },
+     "pressure": {
+      "n": 355,
+      "median": -6.8,
+      "mae": 10.3
+     },
+     "worst_row": {
+      "err": -31.3,
+      "channel": "pressure_psi",
+      "cartridge": ".270 Win.",
+      "charge_gr": 53.6
+     },
+     "editions": 2,
+     "note": "promoted wave 7 (pressure-source wave; owner standing authority \"if it meets our standards it ships\"): BA row is the donor-fit verbatim (Ramshot Magnum 1.5152/13.4070, catalog twin = carrier-twin identity; grid argmin s=1.60 agrees within the tie-break). Fit set is thin (41 AM23-debut rows, 6 cartridges; AM21 holds no Ramshot rows - the tables debut in AM22) - disclosed; the gate is the full AM22-AM25 corpus battery (355 rows), which it passes with zero quarantines."
+    }
+   ],
+   "promotions": [
+    {
+     "wave": 7,
+     "date": "2026-11-16",
+     "powder": "Ramshot MagPro",
+     "ba_row": "Ramshot,MagPro,1.5152,13.4070",
+     "catalogue": "44 -> 45",
+     "evidence": [
+      "state/fit_evidence_w7_ramshot.json",
+      "state/confirm_battery_w7_magpro.json"
+     ],
+     "note": "holdout vel median +0.21 / MAE 3.11 / w10 98.4 (control -11.79 / 11.97 / 28.7); freeze lens clear; zero quarantines on the full corpus",
+     "holdout": {
+      "n": 314,
+      "vel_median": 0.21,
+      "vel_mae": 3.11
+     },
+     "fit_set_disclosure": {
+      "n": 41,
+      "cartridges": 6,
+      "edition": "AM23"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "context": "216-load Hornady reference battery (accuracy.json corpus), current DS1b served surface (tau0/cap 0.30/0.30 ms), scratch rebuild byte-verified vs served artifact (207/207 max-charge errors identical, MAE 4.37)",
+ "n_simulated": 207,
+ "arms": {
+  "own_pair_served": {
+   "max": {
+    "n": 207,
+    "mae": 4.37,
+    "median": 0.92,
+    "w10": 90.3,
+    "mean": 1.12
+   },
+   "start": {
+    "n": 207,
+    "mae": 5.65,
+    "median": 0.69,
+    "w10": 84.5,
+    "mean": 1.18
+   },
+   "note": "arm 1: book anchor visible (served default; own max-charge fill density)"
+  },
+  "leave_one_out_sibling": {
+   "max": {
+    "n": 207,
+    "mae": 5.28,
+    "median": -2.07,
+    "w10": 86.0,
+    "mean": -1.65
+   },
+   "start": {
+    "n": 207,
+    "mae": 6.52,
+    "median": 1.64,
+    "w10": 77.3,
+    "mean": 2.72
+   },
+   "note": "arm 2: IBC_XANCHOR_LOO=1 (merged PR #42 knob); catalog fallbacks 192/216 loads"
+  },
+  "interpolated_anchor": {
+   "max": {
+    "n": 207,
+    "mae": 5.28,
+    "median": -2.07,
+    "w10": 86.0,
+    "mean": -1.65
+   },
+   "start": {
+    "n": 207,
+    "mae": 6.52,
+    "median": 1.64,
+    "w10": 77.3,
+    "mean": 2.72
+   },
+   "note": "arm 3: IBC_XANCHOR_INTERP=1, NEW scratch-harness instrument: linear interp of max_gr vs bullet_gr over same-powder same-CIP siblings (own row excluded), own case-volume basis; catalog fallbacks 192/216. Byte-identical to the LOO arm on every load: every sibling load has at most ONE distinct-bullet sibling in its CIP group, so interpolation degenerates to the nearest-sibling pick, and same-CIP siblings share the caliber-DB case volume"
+  },
+  "catalog_only_context": {
+   "max": {
+    "n": 207,
+    "mae": 5.42,
+    "median": -2.33,
+    "w10": 85.5,
+    "mean": -1.87
+   },
+   "start": {
+    "n": 207,
+    "mae": 6.17,
+    "median": 1.13,
+    "w10": 80.2,
+    "mean": 1.79
+   },
+   "note": "context: IBC_IGN_ANCHOR=0 (powder catalog rho_ref anchor)"
+  }
+ },
+ "deltas": {
+  "self_recall_max_mae_pp": 0.91,
+  "self_recall_start_mae_pp": 0.87
+ },
+ "verify_note": "Parent expectation ~6.52% for LOO max-charge MAE matches the paper Sec 6.3 table measured at the C-16 0.45/0.45 transient state. At the CURRENT DS1b 0.30/0.30 surface the LOO max-charge MAE is 5.28%; 6.52% is now the LOO START-channel MAE (start was 6.61% at C-16). Mechanism confirmed, magnitude moved with DS1b; self-recall worth 0.91pp max / 0.87pp start."
+}

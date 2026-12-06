@@ -1,0 +1,26 @@
+{
+ "units_note": "BA fill term: rho = charge_gr / case_volume_cm3 (gr/cc); rho_ref_cc column gr/cc - same units. eta covolume term: rho_gas = burned-gas mass / free volume (SI kg/m3), eta_rhoref 300 kg/m3 gas-density reference - a different quantity from the BA table rho_ref.",
+ "n_fitted_rows_scoreable": 21114,
+ "n_rows_frac_lt_1": 7689,
+ "pct_frac_lt_1": 36.4,
+ "frac_lt_1_by_lane": {
+  "hodgdon": 5928,
+  "western": 1431,
+  "winacc": 330
+ },
+ "rho_term_summary": {
+  "min": 0.7627,
+  "p5": 0.9334,
+  "median": 1.0,
+  "max": 1.0
+ },
+ "rho_summary_gr_cc": {
+  "p5": 6.94,
+  "median": 11.57,
+  "p95": 14.06
+ },
+ "rho_ref_range_gr_cc": [
+  4.5,
+  14.468
+ ]
+}
