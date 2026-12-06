@@ -1,6 +1,6 @@
 {
- "title": "Published-Data Validation Corpus for the Interior Ballistics Calculator (IBC)",
- "description": "Artifact accompanying 'Published-Data Validation of a Consumer Interior-Ballistics Engine' (reloadingcalc.com/paper.pdf). 30,348-row master table of published loads transcribed from print editions with per-row engine simulation outputs, signed error percentages, quarantine flags, and preregistered analysis outputs. Published load data remains the property of the respective publishers and is reproduced for scientific verification under citation; engine simulation outputs are original work.",
+ "title": "Published-Data Validation Outputs for the Interior Ballistics Calculator (IBC)",
+ "description": "Derived analysis outputs accompanying 'Published-Data Validation of a Consumer Interior-Ballistics Engine' (reloadingcalc.com/paper.pdf): served accuracy artifacts of record and preregistered analysis outputs (bootstrap confidence intervals, anchor-policy variants, ablations, quarantine sweep). Derived statistics only; the row-level load table is planned as a future version. Published load data remains the property of the respective publishers; engine simulation outputs are original work.",
  "creators": [
   {
    "name": "reloadingcalc.com",
